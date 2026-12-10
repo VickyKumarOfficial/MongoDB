@@ -102,19 +102,7 @@ This is the working checklist for bringing the review paper and its submission p
 
 ### 4.3 Generative AI in manuscript preparation
 
-- [ ] Inventory every generative-AI or AI-assisted tool used in research communication or manuscript preparation.
-- [ ] Separate basic spelling, grammar, reference checking, and accessibility-only assistive tools from qualifying GenAI use.
-- [ ] For qualifying use, record the tool or service name and exact purpose.
-- [ ] Verify the accuracy, completeness, impartiality, and originality of every AI-assisted output.
-- [ ] Independently verify every AI-assisted citation and reference against the real source.
-- [ ] Edit AI-assisted text so the final analysis, interpretation, and wording remain the authors' authentic contribution.
-- [ ] Check each tool's terms for privacy, intellectual property, confidentiality, and other rights.
-- [ ] Confirm that no AI tool is listed or cited as an author or co-author.
-- [ ] If disclosure is required, add the section `Declaration of generative AI and AI-assisted technologies in the manuscript preparation process` before the reference list.
-- [ ] In that statement, name the tool or service.
-- [ ] Explain why and how the tool or service was used.
-- [ ] State that the authors reviewed and edited the output and accept full responsibility for the published content.
-- [ ] If no qualifying use occurred, record `[x] N/A - no qualifying GenAI use` in this checklist; do not add an unnecessary manuscript statement.
+- Generative-AI inventory, verification, and disclosure tasks moved to the highlighted deferred-finalization section at the end of this checklist.
 
 ### 4.4 CRediT author contributions
 
@@ -740,4 +728,22 @@ Use this map during the final audit. Every substantive heading in the saved guid
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** If no specific funding was received, insert exactly: `This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors.`
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Ensure the manuscript funding statement matches the portal metadata.
   - **Dependency/ping for this block:** this block is linked directly to the final-author block. Collect funding responses from all three final authors first; only then choose the funded or no-funding statement. Adding the selected statement to the manuscript requires the author's prior approval under the no-unannounced-text-change rule, and the portal metadata must match it exactly.
+
+### Generative AI use and disclosure
+
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Inventory every generative-AI or AI-assisted tool used in research communication or manuscript preparation.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Separate basic spelling, grammar, reference checking, and accessibility-only assistive tools from qualifying GenAI use.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** For qualifying use, record the tool or service name and exact purpose.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Verify the accuracy, completeness, impartiality, and originality of every AI-assisted output.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Independently verify every AI-assisted citation and reference against the real source.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Edit AI-assisted text so the final analysis, interpretation, and wording remain the authors' authentic contribution.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Check each tool's terms for privacy, intellectual property, confidentiality, and other rights.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Confirm that no AI tool is listed or cited as an author or co-author.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** If disclosure is required, add the section `Declaration of generative AI and AI-assisted technologies in the manuscript preparation process` before the reference list.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** In that statement, name the tool or service.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Explain why and how the tool or service was used.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** State that the authors reviewed and edited the output and accept full responsibility for the published content.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** If no qualifying use occurred, record `[x] N/A - no qualifying GenAI use` in this checklist; do not add an unnecessary manuscript statement.
+  - **Evidence already recorded:** the author reported that a faculty member checked the manuscript with the university's Turnitin service and it returned “no AI detected.” This is supporting information only and does not decide whether Elsevier's use-based disclosure requirement applies.
+  - **Dependency/ping for this block:** reopen after the final manuscript and final author list are fixed. The authors must inventory actual tool use and approve any disclosure wording. Adding the disclosure section to the manuscript requires prior author approval under the no-unannounced-text-change rule.
 
