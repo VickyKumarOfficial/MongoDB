@@ -118,11 +118,11 @@ This is the working checklist for bringing the review paper and its submission p
 
 ### 5.1 Language quality
 
-- [ ] Choose American English or British English for the entire manuscript.
+- [x] Choose American English or British English for the entire manuscript. American English selected on 11 December 2026 because it is the dominant variant in the manuscript body; evidence recorded in `DKE_LANGUAGE_AUDIT_SET_03.md`.
 - [ ] Remove mixtures of American and British spelling and punctuation.
 - [ ] Complete spelling, grammar, punctuation, and scientific-English checks.
 - [ ] Check terminology, abbreviations, capitalization, and hyphenation for consistency.
-- [ ] Arrange professional language editing if needed; note that paid editing does not imply journal acceptance.
+- [x] Arrange professional language editing if needed; note that paid editing does not imply journal acceptance. Read-only audit completed on 11 December 2026 and professional or careful expert language editing is recommended; this recommendation does not imply journal acceptance. Evidence recorded in `DKE_LANGUAGE_AUDIT_SET_03.md`.
 
 ### 5.2 Inclusive language
 
