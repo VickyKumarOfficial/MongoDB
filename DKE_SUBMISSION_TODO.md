@@ -92,16 +92,7 @@ This is the working checklist for bringing the review paper and its submission p
 
 ### 4.1 Competing interests
 
-- [ ] Ask every author about employment, consultancies, stock ownership, honoraria, paid expert testimony, patents, grants, funding, and DKE editorial or advisory roles.
-- [ ] Resolve and record every author's response.
-- [ ] Complete Elsevier's [declarations tool](https://declarations.elsevier.com/) even if there is nothing to declare.
-- [ ] If nothing applies, select "I have nothing to declare."
-- [ ] If an author has a journal role, enter the required disclosure under "Other Activities."
-- [ ] If an author has a journal role, inform the journal and publisher before completing submission.
-- [ ] Download the resulting declaration as `.doc` or `.docx`.
-- [ ] Name the file clearly, for example `Declaration_of_Competing_Interest.docx`.
-- [ ] Upload the declaration Word file during the attach/upload-files step.
-- [ ] Do not add signatures; the guide says they are not required.
+- Competing-interest collection, declaration generation, and upload tasks moved to the highlighted deferred-finalization section at the end of this checklist.
 
 ### 4.2 Funding
 
@@ -730,4 +721,18 @@ Use this map during the final audit. Every substantive heading in the saved guid
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Keep those details current throughout review and publication.
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Check whether the corresponding author's affiliation affects publishing-agreement eligibility or discounts.
   - **Dependency/ping for this block:** use the final frozen author list first; then ensure the same corresponding-author identity and contact details appear on the title page and in the submission portal.
+
+### Competing interests
+
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Ask every author about employment, consultancies, stock ownership, honoraria, paid expert testimony, patents, grants, funding, and DKE editorial or advisory roles.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Resolve and record every author's response.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Complete Elsevier's [declarations tool](https://declarations.elsevier.com/) even if there is nothing to declare.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** If nothing applies, select "I have nothing to declare."
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** If an author has a journal role, enter the required disclosure under "Other Activities."
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** If an author has a journal role, inform the journal and publisher before completing submission.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Download the resulting declaration as `.doc` or `.docx`.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Name the file clearly, for example `Declaration_of_Competing_Interest.docx`.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Upload the declaration Word file during the attach/upload-files step.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Do not add signatures; the guide says they are not required.
+  - **Dependency/ping for this block:** reopen only after the final three-author list is frozen; collect every author's response before using the declarations tool, and generate the Word file before the portal upload step.
 
