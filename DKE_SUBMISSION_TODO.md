@@ -107,13 +107,7 @@ This is the working checklist for bringing the review paper and its submission p
 ### 4.4 CRediT author contributions
 
 - First 10 CRediT statement and role-assignment tasks moved to the highlighted deferred-finalization section at the end of this checklist.
-- [ ] Consider each role explicitly: Software.
-- [ ] Consider each role explicitly: Supervision.
-- [ ] Consider each role explicitly: Validation.
-- [ ] Consider each role explicitly: Visualization.
-- [ ] Consider each role explicitly: Writing - original draft.
-- [ ] Consider each role explicitly: Writing - review and editing.
-- [ ] Confirm that one author may hold several roles and that unused roles need not appear.
+- Remaining seven CRediT role and usage tasks moved to the highlighted deferred-finalization section at the end of this checklist.
 
 ### 4.5 Acknowledgements
 
@@ -751,4 +745,15 @@ Use this map during the final audit. Every substantive heading in the saved guid
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Consider each role explicitly: Project administration.
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Consider each role explicitly: Resources.
   - **Dependency/ping for this block:** reopen after the final author names and order are frozen. Assign only roles each author actually performed, confirm the assignments with all three authors, and keep the statement consistent with the submission portal.
+
+### CRediT author contributions — linked to final authors, set 2
+
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Consider each role explicitly: Software.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Consider each role explicitly: Supervision.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Consider each role explicitly: Validation.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Consider each role explicitly: Visualization.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Consider each role explicitly: Writing - original draft.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Consider each role explicitly: Writing - review and editing.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Confirm that one author may hold several roles and that unused roles need not appear.
+  - **Dependency/ping for this block:** complete together with CRediT set 1 after the final author list is frozen; roles may be shared, but no role should be assigned to an author who did not perform it.
 
