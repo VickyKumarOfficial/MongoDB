@@ -106,16 +106,7 @@ This is the working checklist for bringing the review paper and its submission p
 
 ### 4.4 CRediT author contributions
 
-- [ ] Prepare a CRediT contribution statement naming each author.
-- [ ] Assign only applicable roles and confirm them with all authors.
-- [ ] Consider each role explicitly: Conceptualization.
-- [ ] Consider each role explicitly: Data curation.
-- [ ] Consider each role explicitly: Formal analysis.
-- [ ] Consider each role explicitly: Funding acquisition.
-- [ ] Consider each role explicitly: Investigation.
-- [ ] Consider each role explicitly: Methodology.
-- [ ] Consider each role explicitly: Project administration.
-- [ ] Consider each role explicitly: Resources.
+- First 10 CRediT statement and role-assignment tasks moved to the highlighted deferred-finalization section at the end of this checklist.
 - [ ] Consider each role explicitly: Software.
 - [ ] Consider each role explicitly: Supervision.
 - [ ] Consider each role explicitly: Validation.
@@ -746,4 +737,18 @@ Use this map during the final audit. Every substantive heading in the saved guid
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** If no qualifying use occurred, record `[x] N/A - no qualifying GenAI use` in this checklist; do not add an unnecessary manuscript statement.
   - **Evidence already recorded:** the author reported that a faculty member checked the manuscript with the university's Turnitin service and it returned “no AI detected.” This is supporting information only and does not decide whether Elsevier's use-based disclosure requirement applies.
   - **Dependency/ping for this block:** reopen after the final manuscript and final author list are fixed. The authors must inventory actual tool use and approve any disclosure wording. Adding the disclosure section to the manuscript requires prior author approval under the no-unannounced-text-change rule.
+
+### CRediT author contributions — linked to final authors, set 1
+
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Prepare a CRediT contribution statement naming each author.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Assign only applicable roles and confirm them with all authors.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Consider each role explicitly: Conceptualization.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Consider each role explicitly: Data curation.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Consider each role explicitly: Formal analysis.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Consider each role explicitly: Funding acquisition.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Consider each role explicitly: Investigation.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Consider each role explicitly: Methodology.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Consider each role explicitly: Project administration.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Consider each role explicitly: Resources.
+  - **Dependency/ping for this block:** reopen after the final author names and order are frozen. Assign only roles each author actually performed, confirm the assignments with all three authors, and keep the statement consistent with the submission portal.
 
