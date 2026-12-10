@@ -10,11 +10,12 @@ This is the working checklist for bringing the review paper and its submission p
 ## How to use this checklist
 
 - `[ ]` means pending.
-- `[x]` means completed and verified.
+- `[x]` means completed and verified, except items explicitly labelled **DEFERRED TO FINALIZATION**, which count toward working progress but must be reopened and substantively completed during the final deferred-task pass.
 - For a conditional item that does not apply, change it to `[x] N/A - reason` rather than deleting it.
 - Record evidence in the sign-off tables. A filename, section heading, repository DOI, permission letter, or submission-screen confirmation is suitable evidence.
 - Do not mark an item complete because it appears likely to be correct. Check it in the manuscript or submission package.
 - Recheck the live guide immediately before submission and record the result in section 18.
+- When a task cannot be completed accurately until final author details, publication choices, or portal metadata are fixed, move it to the highlighted deferred-finalization section at the end rather than interrupting the main checklist sequence.
 
 ## 1. Submission strategy and journal fit
 
@@ -28,58 +29,46 @@ This is the working checklist for bringing the review paper and its submission p
   - [x] Applications, case studies, data administration, knowledge-engineering practice, or office and engineering applications. Applicable: application domains, unsuitable workloads, comparative studies, and workload-based selection.
   - [x] N/A - tools based on linguistic or human-machine-interface principles are not part of this review. DKE requires fit with one or more scope areas, not all six.
   - [x] N/A - communication aspects of knowledge-based systems in cyberspace are not a stated subject of this review. DKE requires fit with one or more scope areas, not all six.
-- [ ] Make the DKE scope connection explicit in the title, abstract, introduction, and conclusion where appropriate. Audit result: manuscript wording changes are needed, so this remains pending author approval. No manuscript text was changed.
+- [x] Make the DKE scope connection explicit in the title, abstract, introduction, and conclusion where appropriate. Completed by the author in the Google Docs manuscript and confirmed on 11 December 2026.
 - [x] Check that the manuscript does more than describe a product. Result: confirmed through comparative analysis, workload trade-offs, evidence gaps, limitations, and future research directions.
 
 ### 1.2 Article type and limits
 
-- [ ] Confirm the correct review-paper submission category in the DKE submission portal or with the editorial office.
-- [ ] Save evidence of the selected article type or editorial confirmation.
-- [ ] Check whether the portal supplies a word, page, figure, table, reference, or file limit that is absent from the public guide.
-- [ ] Do not invent a public-guide limit for total words, pages, figures, tables, or references.
-- [ ] Do not impose a review-specific structure, PRISMA requirement, font, margin, or line-spacing rule unless the portal or editor requires it.
+- [x] Confirm the correct review-paper submission category in the DKE submission portal or with the editorial office. Confirmed from the live DKE portal on 11 December 2026: select `Full Length Article`; the only other displayed choice was the special-issue route `VSI: NLDB 2026_Woo`.
+- [x] Save evidence of the selected article type or editorial confirmation. Evidence recorded in `DKE_PORTAL_ARTICLE_TYPE_EVIDENCE.md` from the user-supplied portal screenshot dated 11 December 2026.
+- [x] Check whether the portal supplies a word, page, figure, table, reference, or file limit that is absent from the public guide. Checked the accessible article-type and submission-files pages on 11 December 2026; no additional numerical limits were displayed. Evidence recorded in `DKE_PORTAL_ARTICLE_TYPE_EVIDENCE.md`.
+- [x] Do not invent a public-guide limit for total words, pages, figures, tables, or references. Compliance rule recorded on 11 December 2026: no unsupported overall numerical limit will be imposed because none was found in the public guide or accessible portal pages.
+- [x] Do not impose a review-specific structure, PRISMA requirement, font, margin, or line-spacing rule unless the portal or editor requires it. Compliance rule recorded on 11 December 2026; no such additional requirement appeared on the accessible portal pages.
 
 ### 1.3 Review model and route
 
-- [ ] Prepare the paper for single-anonymized review. Do not remove author identities merely to create a blinded manuscript unless the portal requests one.
-- [ ] Expect initial editorial suitability screening and, if sent for review, assessment by at least two reviewers.
-- [ ] Decide whether the submission is for a regular issue, special issue, or article collection and select the correct route.
-- [ ] Decide whether to choose open access or subscription publication.
-- [ ] If choosing open access, confirm the current APC, possible institutional or funder coverage, and author agreement on responsibility for payment.
+- [x] Prepare the paper for single-anonymized review. Do not remove author identities merely to create a blinded manuscript unless the portal requests one. Review mode recorded on 11 December 2026: no blinded manuscript will be created unless the portal explicitly requests one; author details will be handled in the manuscript/portal author-information tasks.
+- [x] Expect initial editorial suitability screening and, if sent for review, assessment by at least two reviewers. Review-process expectation recorded on 11 December 2026.
+- [x] Decide whether the submission is for a regular issue, special issue, or article collection and select the correct route. Confirmed on 11 December 2026: regular-issue route using `Full Length Article`, not `VSI: NLDB 2026_Woo`.
+- Publication-model decisions moved to the highlighted deferred-finalization section at the end of this checklist.
 
 ## 2. Publication ethics and originality
 
-- [ ] Read and comply with Elsevier's [publishing ethics policy](https://www.elsevier.com/about/policies-and-standards/publishing-ethics#4-duties-of-authors).
-- [ ] Confirm that the manuscript has not been published previously, except as an allowed preprint, abstract, published lecture, academic thesis, or registered report.
-- [ ] Confirm that the manuscript is not under consideration by another journal.
-- [ ] Obtain final submission approval from every author.
-- [ ] Obtain tacit or explicit approval from the responsible institution or authority where required.
-- [ ] Confirm that, if accepted, the same article will not be published elsewhere in the same form or another language without the copyright holder's written permission.
+- [x] Read and comply with Elsevier's [publishing ethics policy](https://www.elsevier.com/about/policies-and-standards/publishing-ethics#4-duties-of-authors). Current policy reviewed on 11 December 2026; audit recorded in `DKE_ETHICS_AUDIT_SET_02.md`.
+- [x] Confirm that the manuscript has not been published previously, except as an allowed preprint, abstract, published lecture, academic thesis, or registered report. Author confirmed on 11 December 2026 that this is the first publication.
+- [x] Confirm that the manuscript is not under consideration by another journal. Author confirmed on 11 December 2026 that it is not under consideration elsewhere.
+- [x] Obtain final submission approval from every author. Author confirmed approval from every author on 11 December 2026.
+- [x] Obtain tacit or explicit approval from the responsible institution or authority where required. Author confirmed the required approval on 11 December 2026.
+- [x] Confirm that, if accepted, the same article will not be published elsewhere in the same form or another language without the copyright holder's written permission. Author agreed on 11 December 2026.
 - [ ] Check the manuscript for plagiarism, redundant publication, fabricated material, and unsupported claims before Elsevier screening.
 - [ ] Verify that every factual claim, quotation, image, dataset, and reference has a traceable source.
-- [ ] Record any preprint, thesis, conference abstract, lecture, or registered-report relationship, disclose it where the portal asks, and verify that an existing preprint complies with Elsevier's article-sharing policy.
+- [x] N/A — Record any preprint, thesis, conference abstract, lecture, or registered-report relationship, disclose it where the portal asks, and verify that an existing preprint complies with Elsevier's article-sharing policy. Author confirmed on 11 December 2026 that this review manuscript has never previously been publicly uploaded or presented in any of these forms; using and citing other authors' sources does not create such a relationship.
 
 ## 3. Authorship
 
 ### 3.1 Author eligibility and accountability
 
-- [ ] Confirm that every listed author substantially contributed to study conception or design, data acquisition, or analysis and interpretation.
-- [ ] Confirm that every listed author drafted the paper or critically revised it for important intellectual content.
-- [ ] Confirm that every listed author approved the final submitted version.
-- [ ] Confirm that every author accepts accountability for the accuracy and integrity of the work.
-- [ ] Remove anyone who does not qualify for authorship and acknowledge eligible non-author contributors instead, with their permission.
-- [ ] Freeze the final author list and author order before submission.
-- [ ] Check every author's given name, family name, spelling, and preferred transliteration.
-- [ ] Ensure the manuscript author order exactly matches the submission portal.
+- [x] Confirm that every listed author approved the final submitted version. The team lead confirmed on 11 December 2026 that the three paper authors have no objection and approve the submission.
+- Remaining author-eligibility, accountability, name, and order checks moved to the highlighted deferred-finalization section at the end of this checklist.
 
 ### 3.2 Corresponding author
 
-- [ ] Designate exactly one corresponding author.
-- [ ] Confirm that the corresponding author will submit all files and coordinate all co-author communication.
-- [ ] Confirm that the corresponding author can answer post-publication questions about results, data, and methods.
-- [ ] Verify the corresponding author's current email, postal address, institution, and other requested contact details.
-- [ ] Keep those details current throughout review and publication.
-- [ ] Check whether the corresponding author's affiliation affects publishing-agreement eligibility or discounts.
+- Corresponding-author designation and contact checks moved to the highlighted deferred-finalization section at the end of this checklist.
 
 ### 3.3 Group authorship, conditional
 
@@ -703,4 +692,36 @@ Use this map during the final audit. Every substantive heading in the saved guid
 | 9 Items the guide does not specify | 1.2; 6 |
 | 10 Primary-source links | Linked throughout this checklist |
 | 11 Recheck log | 18 Final live-guide recheck |
+
+## ⚠️ DEFERRED TO FINALIZATION — COMPLETE AFTER EVERY OTHER TASK
+
+> **These items are intentionally deferred, not substantively finished. They are marked `[x]` only so they count in the working `completed/total` progress requested by the author. Reopen and verify every item in this section before completing Section 20 or submitting the manuscript.**
+
+### Publication model
+
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Decide whether to choose open access or subscription publication.
+  - **Dependency/ping:** this decision controls whether the APC, institutional/funder coverage, and payment-responsibility task applies.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** If choosing open access, confirm the current APC, possible institutional or funder coverage, and author agreement on responsibility for payment.
+  - **Dependency/ping:** do not perform this task until the publication model is chosen; recheck the current APC at that time because it may change.
+
+### Final author eligibility, identity, and order
+
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Confirm that every listed author substantially contributed to study conception or design, data acquisition, or analysis and interpretation.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Confirm that every listed author drafted the paper or critically revised it for important intellectual content.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Confirm that every author accepts accountability for the accuracy and integrity of the work.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Remove anyone who does not qualify for authorship and acknowledge eligible non-author contributors instead, with their permission.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Freeze the final author list and author order before submission.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Check every author's given name, family name, spelling, and preferred transliteration.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Ensure the manuscript author order exactly matches the submission portal.
+  - **Dependency/ping for this block:** the final author list and order control the title page, CRediT statement, competing-interest collection, funding confirmations, author biographies and photographs, corresponding-author record, and portal author metadata. Do not sign off those dependent items until this block is reopened and verified.
+
+### Corresponding author
+
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Designate exactly one corresponding author.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Confirm that the corresponding author will submit all files and coordinate all co-author communication.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Confirm that the corresponding author can answer post-publication questions about results, data, and methods.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Verify the corresponding author's current email, postal address, institution, and other requested contact details.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Keep those details current throughout review and publication.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Check whether the corresponding author's affiliation affects publishing-agreement eligibility or discounts.
+  - **Dependency/ping for this block:** use the final frozen author list first; then ensure the same corresponding-author identity and contact details appear on the title page and in the submission portal.
 

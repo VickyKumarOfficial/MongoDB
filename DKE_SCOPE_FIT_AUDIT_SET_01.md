@@ -21,21 +21,20 @@ The review fits *Data & Knowledge Engineering* through its analysis of document-
 | 6. Assess applications, case studies, and management issues | Applicable and completed | Sections 5.3, 6.1 to 6.3, and 7.1 discuss application domains, unsuitable workloads, comparative studies, and selection criteria. |
 | 7. Assess linguistic or human-machine-interface tools | N/A and resolved | The review does not study this DKE topic. Coverage of every DKE scope topic is not required. |
 | 8. Assess communication aspects of knowledge-based systems in cyberspace | N/A and resolved | The review does not state this as a subject. Its fit rests on four other DKE scope areas. |
-| 9. Make the DKE connection explicit in the title, abstract, introduction, and conclusion | Pending author approval | The title is only "MongoDB Review Paper." No abstract was found in the document body. The introduction has strong database relevance but does not explicitly frame the contribution for DKE. The table of contents lists a conclusion, but no conclusion heading or conclusion text was found in the main body before the references. Completing this item requires manuscript changes. |
+| 9. Make the DKE connection explicit in the title, abstract, introduction, and conclusion | Completed by the author | The updated Google Docs manuscript contains the revised title, an abstract below the title, the approved scope sentence in Section 1.3, and Section 9 before the references. Completion recorded on 11 December 2026. |
 | 10. Confirm the paper analyzes principles rather than only describing MongoDB | Completed | Sections 6 to 8 compare database models, analyze workload trade-offs, identify evidence limitations, and propose research directions. |
 
-## Read-only findings that require a later author decision
+## Author-completed manuscript additions
 
-No wording has been changed. To complete task 9, the authors will need to approve work on the following items:
+Codex did not change the manuscript. The author completed the following items in Google Docs:
 
-1. Replace or expand the generic title so it states the review's analytical contribution.
-2. Add a journal-compliant abstract that makes the DKE connection clear.
-3. Decide whether to add one explicit DKE-fit sentence to the introduction.
-4. Add or restore the conclusion that appears in the table of contents but was not found in the manuscript body.
-5. Make the final conclusion state what the synthesis contributes to data and knowledge engineering.
+1. Replaced the generic title with a title stating the review's analytical contribution.
+2. Added an abstract below the title and before the table of contents.
+3. Added the approved DKE-fit sentence in Section 1.3 before the organization paragraph.
+4. Added Section 9 before the references.
+5. Stated the synthesis's contribution to data and knowledge engineering in the conclusion.
 
 ## Set result
 
-Resolved in this set: 9 of 10 tasks.  
-Still pending: task 9, because completing it would require changes to manuscript wording.  
-Overall checklist progress after this set: 9 of 416 tasks.
+Resolved in this set: 10 of 10 tasks.  
+Overall checklist progress after this set: 10 of 416 tasks.
