@@ -111,10 +111,8 @@ This is the working checklist for bringing the review paper and its submission p
 
 ### 4.5 Acknowledgements
 
-- [ ] Identify non-author contributors who assisted with research, language, writing, or proofreading.
-- [ ] Obtain permission to name acknowledged individuals where appropriate.
-- [ ] Create a separate Acknowledgements section directly before the reference list.
-- [ ] Do not put acknowledgements on the title page or in a title footnote.
+- Author-dependent acknowledgement identification, permission, and manuscript-section tasks moved to the highlighted deferred-finalization section at the end of this checklist.
+- [x] Do not put acknowledgements on the title page or in a title footnote. Placement rule recorded on 11 December 2026.
 
 ## 5. Language, inclusion, and population reporting
 
@@ -756,4 +754,11 @@ Use this map during the final audit. Every substantive heading in the saved guid
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Consider each role explicitly: Writing - review and editing.
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Confirm that one author may hold several roles and that unused roles need not appear.
   - **Dependency/ping for this block:** complete together with CRediT set 1 after the final author list is frozen; roles may be shared, but no role should be assigned to an author who did not perform it.
+
+### Acknowledgements — linked to final authors and contributors
+
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Identify non-author contributors who assisted with research, language, writing, or proofreading.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Obtain permission to name acknowledged individuals where appropriate.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Create a separate Acknowledgements section directly before the reference list.
+  - **Dependency/ping for this block:** discuss during the final three-author meeting after the author list is frozen. Determine whether anyone outside the final author list contributed, obtain permission before naming them, and obtain explicit approval before adding acknowledgement wording to the manuscript.
 
