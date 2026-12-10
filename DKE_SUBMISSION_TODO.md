@@ -82,11 +82,11 @@ This is the working checklist for bringing the review paper and its submission p
 
 ### 3.4 Authorship changes
 
-- [ ] Tell all authors that DKE generally does not consider authorship changes after submission.
-- [ ] If a pre-acceptance change becomes unavoidable, obtain editor approval before making it.
-- [ ] Use Elsevier's [Authorship Change Request form](https://legacyfileshare.elsevier.com/gfa/authorship-change-request-form.pdf).
-- [ ] Provide the reason and written agreement of every author, including anyone added or removed.
-- [ ] Do not request or make an authorship change after acceptance.
+- [x] Tell all authors that DKE generally does not consider authorship changes after submission. Policy recorded and accepted for this submission on 11 December 2026.
+- [x] N/A — If a pre-acceptance change becomes unavoidable, obtain editor approval before making it. No authorship change is currently requested; reopen this item if that changes.
+- [x] N/A — Use Elsevier's [Authorship Change Request form](https://legacyfileshare.elsevier.com/gfa/authorship-change-request-form.pdf). No authorship change is currently requested; reopen this item if that changes.
+- [x] N/A — Provide the reason and written agreement of every author, including anyone added or removed. No authorship change is currently requested; reopen this item if that changes.
+- [x] Do not request or make an authorship change after acceptance. Policy recorded and accepted for this submission on 11 December 2026.
 
 ## 4. Declarations and author statements
 
