@@ -36,6 +36,8 @@ On 11 December 2026, the author confirmed that:
 - The author confirmation excludes prior or concurrent publication; the formal similarity and claim-support checks remain separate requirements.
 - Fabrication cannot be conclusively excluded from manuscript text alone; the review's cited facts and summaries must remain verifiable against their source documents.
 
+These two open checks were moved to the checklist's highlighted deferred-finalization section on 11 December 2026. They count toward working progress but remain substantively incomplete until their stated dependencies are satisfied.
+
 ## Detailed manuscript screening performed
 
 The latest Google Docs manuscript was exported read-only and screened without altering it.

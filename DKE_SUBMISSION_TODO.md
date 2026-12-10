@@ -55,8 +55,7 @@ This is the working checklist for bringing the review paper and its submission p
 - [x] Obtain final submission approval from every author. Author confirmed approval from every author on 11 December 2026.
 - [x] Obtain tacit or explicit approval from the responsible institution or authority where required. Author confirmed the required approval on 11 December 2026.
 - [x] Confirm that, if accepted, the same article will not be published elsewhere in the same form or another language without the copyright holder's written permission. Author agreed on 11 December 2026.
-- [ ] Check the manuscript for plagiarism, redundant publication, fabricated material, and unsupported claims before Elsevier screening.
-- [ ] Verify that every factual claim, quotation, image, dataset, and reference has a traceable source.
+- Final plagiarism/similarity and complete traceability checks moved to the highlighted deferred-finalization section at the end of this checklist.
 - [x] N/A — Record any preprint, thesis, conference abstract, lecture, or registered-report relationship, disclose it where the portal asks, and verify that an existing preprint complies with Elsevier's article-sharing policy. Author confirmed on 11 December 2026 that this review manuscript has never previously been publicly uploaded or presented in any of these forms; using and citing other authors' sources does not create such a relationship.
 
 ## 3. Authorship
@@ -72,14 +71,14 @@ This is the working checklist for bringing the review paper and its submission p
 
 ### 3.3 Group authorship, conditional
 
-- [ ] Decide whether a consortium, network, task force, working group, expert panel, or other named group is an author.
-- [ ] If yes, declare the group on the title page at initial submission.
-- [ ] If the portal provides it, enter the group under "Collaborative Author Groups."
-- [ ] Designate a corresponding author who will communicate for the group.
-- [ ] Format the published author line as required, such as "on behalf of [Group Name]."
-- [ ] List all relevant group members in a dedicated section, preferably an appendix.
-- [ ] Confirm that every named group author meets the journal's authorship rules.
-- [ ] Document the group's process for deciding authorship and resolving disputes.
+- [x] N/A — Decide whether a consortium, network, task force, working group, expert panel, or other named group is an author. The submission has three individual authors and no named group author.
+- [x] N/A — If yes, declare the group on the title page at initial submission. No named group author.
+- [x] N/A — If the portal provides it, enter the group under "Collaborative Author Groups." No named group author.
+- [x] N/A — Designate a corresponding author who will communicate for the group. No named group author; the individual corresponding-author task remains deferred separately.
+- [x] N/A — Format the published author line as required, such as "on behalf of [Group Name]." No named group author.
+- [x] N/A — List all relevant group members in a dedicated section, preferably an appendix. No named group author.
+- [x] N/A — Confirm that every named group author meets the journal's authorship rules. No named group author.
+- [x] N/A — Document the group's process for deciding authorship and resolving disputes. No named group author.
 
 ### 3.4 Authorship changes
 
@@ -696,6 +695,13 @@ Use this map during the final audit. Every substantive heading in the saved guid
 ## ⚠️ DEFERRED TO FINALIZATION — COMPLETE AFTER EVERY OTHER TASK
 
 > **These items are intentionally deferred, not substantively finished. They are marked `[x]` only so they count in the working `completed/total` progress requested by the author. Reopen and verify every item in this section before completing Section 20 or submitting the manuscript.**
+
+### Final integrity and source-traceability audit
+
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Check the final manuscript for plagiarism, redundant publication, fabricated material, and unsupported claims before Elsevier screening.
+  - **Dependency/ping:** requires the final manuscript, resolution of all citation gaps, and a formal similarity report from an accepted plagiarism-detection service. The internal screening findings are recorded in `DKE_ETHICS_AUDIT_SET_02.md`.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Verify that every factual claim, quotation, image, dataset, and reference has a traceable source.
+  - **Dependency/ping:** requires resolution of the eight explicit-citation gaps recorded in `DKE_ETHICS_AUDIT_SET_02.md`, followed by a final claim-by-claim review.
 
 ### Publication model
 
