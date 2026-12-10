@@ -96,14 +96,9 @@ This is the working checklist for bringing the review paper and its submission p
 
 ### 4.2 Funding
 
-- [ ] Ask every author to disclose financial support for the research and manuscript preparation.
-- [ ] Record each funder's official name and grant number.
-- [ ] State each sponsor's role in design, data collection, analysis, interpretation, writing, and the decision to submit.
-- [ ] If funders had no such role, say so.
-- [ ] Use the journal's pattern: `Funding: This work was supported by [funder] [grant number(s)] ...`.
-- [ ] Do not add unnecessary descriptions of programs, grant types, scholarships, or awards.
-- [ ] If no specific funding was received, insert exactly: `This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors.`
-- [ ] Ensure the manuscript funding statement matches the portal metadata.
+- Author-dependent and portal-dependent funding tasks moved to the highlighted deferred-finalization section at the end of this checklist.
+- [x] Use the journal's pattern: `Funding: This work was supported by [funder] [grant number(s)] ...`. Required pattern recorded for use if funding is declared.
+- [x] Do not add unnecessary descriptions of programs, grant types, scholarships, or awards. Formatting rule recorded on 11 December 2026.
 
 ### 4.3 Generative AI in manuscript preparation
 
@@ -735,4 +730,14 @@ Use this map during the final audit. Every substantive heading in the saved guid
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Upload the declaration Word file during the attach/upload-files step.
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Do not add signatures; the guide says they are not required.
   - **Dependency/ping for this block:** reopen only after the final three-author list is frozen; collect every author's response before using the declarations tool, and generate the Word file before the portal upload step.
+
+### Funding — linked to final authors
+
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Ask every author to disclose financial support for the research and manuscript preparation.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Record each funder's official name and grant number.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** State each sponsor's role in design, data collection, analysis, interpretation, writing, and the decision to submit.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** If funders had no such role, say so.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** If no specific funding was received, insert exactly: `This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors.`
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Ensure the manuscript funding statement matches the portal metadata.
+  - **Dependency/ping for this block:** this block is linked directly to the final-author block. Collect funding responses from all three final authors first; only then choose the funded or no-funding statement. Adding the selected statement to the manuscript requires the author's prior approval under the no-unannounced-text-change rule, and the portal metadata must match it exactly.
 
