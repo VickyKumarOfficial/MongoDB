@@ -129,55 +129,45 @@ This is the working checklist for bringing the review paper and its submission p
 - [x] Remove language implying superiority based on age, gender, race, ethnicity, culture, sexual orientation, disability, or health. Read-only manuscript scan completed on 11 December 2026; no such language was found.
 - [x] Mention personal characteristics only when relevant and valid. Read-only manuscript scan completed on 11 December 2026; no unnecessary personal-characteristic references were found.
 - [x] Prefer gender-neutral plural nouns where suitable. Read-only scan completed on 11 December 2026; no gendered occupational or collective nouns requiring plural-neutral replacement were found.
-- [ ] Avoid unnecessary `he`, `she`, and `he/she` constructions.
-- [ ] Remove stereotypes, slang, dominant-culture assumptions, cultural assumptions, and assumptions about reader beliefs.
+- [x] SKIPPED BY AUTHOR — Avoid unnecessary `he`, `she`, and `he/she` constructions. One unnecessary `he` was found in Section 5.3; the author reviewed the proposed correction and explicitly chose to skip it on 11 December 2026.
+- [x] Remove stereotypes, slang, dominant-culture assumptions, cultural assumptions, and assumptions about reader beliefs. Read-only manuscript scan completed on 11 December 2026; none were found.
 
 ### 5.3 Sex- and gender-based analysis, conditional
 
-- [ ] Decide whether the work involves or pertains to humans, animals, or eukaryotic cells.
-- [ ] If yes, evaluate sex and gender in the research design under funder requirements and field practice.
-- [ ] Address relevant sex or gender dimensions in the manuscript.
-- [ ] If not addressed, state this as a limitation on generalizability where relevant.
-- [ ] Define explicitly how `sex` and `gender` are used in the paper.
-- [ ] Check applicable reporting against the [SAGER guidelines](https://researchintegrityjournal.biomedcentral.com/articles/10.1186/s41073-016-0007-6/tables/1).
-- [ ] Complete the [SAGER checklist](https://ease.org.uk/wp-content/uploads/2023/01/EASE-SAGER-Checklist-2022.pdf) when applicable.
+- [x] N/A — Decide whether the work involves or pertains to humans, animals, or eukaryotic cells. This database-systems review does not involve or pertain to humans, animals, or eukaryotic cells.
+- [x] N/A — If yes, evaluate sex and gender in the research design under funder requirements and field practice. The triggering subject matter is absent.
+- [x] N/A — Address relevant sex or gender dimensions in the manuscript. The review concerns database systems and contains no relevant human, animal, or cell-based dimension.
+- [x] N/A — If not addressed, state this as a limitation on generalizability where relevant. Sex and gender are outside the review's subject matter, so no such limitation is relevant.
+- [x] N/A — Define explicitly how `sex` and `gender` are used in the paper. Neither term is used as a study variable or analytical category.
+- [x] N/A — Check applicable reporting against the [SAGER guidelines](https://researchintegrityjournal.biomedcentral.com/articles/10.1186/s41073-016-0007-6/tables/1). SAGER reporting is not applicable to this database-systems review.
+- [x] N/A — Complete the [SAGER checklist](https://ease.org.uk/wp-content/uploads/2023/01/EASE-SAGER-Checklist-2022.pdf) when applicable. The applicability condition is not met.
 
 ## 6. Manuscript source and general formatting
 
-- [ ] Use the editable Word manuscript as the main source file: `.doc` or `.docx`.
-- [ ] Do not submit PDF as the only manuscript source.
-- [ ] Format the Word manuscript in a single-column layout.
-- [ ] Remove all strikethrough unless scientifically necessary.
-- [ ] Remove all underlining unless scientifically necessary.
-- [ ] Confirm that all text-based supporting files are editable.
-- [ ] If using LaTeX instead, supply `.tex`, all editable source files, and a PDF.
-- [ ] If using LaTeX, consider Elsevier's template and verify that two-column formatting is used only in the permitted LaTeX route.
-- [ ] Do not add arbitrary font, size, margin, or line-spacing rules not stated by the guide or portal.
+- [x] Use the editable Word manuscript as the main source file: `.doc` or `.docx`. Latest read-only manuscript export verified as `.docx` on 11 December 2026.
+- [x] Do not submit PDF as the only manuscript source. Editable `.docx` established as the main source; PDF-only submission will not be used.
+- [x] Format the Word manuscript in a single-column layout. OOXML inspection confirmed one column in the manuscript section on 11 December 2026.
+- [x] Remove all strikethrough unless scientifically necessary. OOXML inspection found zero directly formatted strikethrough runs.
+- [x] Remove all underlining unless scientifically necessary. OOXML inspection found zero directly formatted underlined runs.
+- Supporting-file editability check moved to the highlighted deferred-finalization section at the end of this checklist.
+- [x] N/A — If using LaTeX instead, supply `.tex`, all editable source files, and a PDF. The submission uses Word, not LaTeX.
+- [x] N/A — If using LaTeX, consider Elsevier's template and verify that two-column formatting is used only in the permitted LaTeX route. The submission uses Word, not LaTeX.
+- [x] Do not add arbitrary font, size, margin, or line-spacing rules not stated by the guide or portal. Compliance rule reconfirmed on 11 December 2026; no unsupported formatting rule will be imposed.
 
 ## 7. Title page
 
-- [ ] Make the title concise and informative.
-- [ ] Remove abbreviations and formulae from the title unless widely established and understood.
-- [ ] List each author's given name and family name accurately.
-- [ ] Match author order to the submission portal exactly.
-- [ ] If used, place an author's own-script name in parentheses after the English transliteration.
-- [ ] List affiliations where the work was performed below the author names.
-- [ ] Mark author-affiliation links with lowercase superscript letters.
-- [ ] Place the matching lowercase superscript before each affiliation address.
-- [ ] Give the full, independently verifiable institution name or its standard abbreviation.
-- [ ] Give the complete postal address of every affiliation.
-- [ ] Include the country for every affiliation.
-- [ ] Clearly identify the corresponding author.
-- [ ] Include the corresponding author's publishable email address and confirm that the author understands it will be published.
-- [ ] If an author has moved, retain the work-site affiliation as the main affiliation.
-- [ ] If needed, add the present or permanent address as a footnote using a superscript Arabic numeral.
-- [ ] If group authorship applies, add the group information required in section 3.3.
+- [x] Make the title concise and informative. Verified on 11 December 2026: `MongoDB for Data Engineering: A Review of Document Modeling, Architecture, Workload Trade-offs, and Research Gaps` identifies the system, analytical scope, trade-offs, and research-gap focus.
+- [x] Remove abbreviations and formulae from the title unless widely established and understood. Verified on 11 December 2026: the title contains no formula and only the firmly established product name `MongoDB`.
+- Initial author-name, order, transliteration, and affiliation tasks moved to the highlighted deferred-finalization section at the end of this checklist.
+- Affiliation-link, institution-name, postal-address, and country tasks moved to the highlighted deferred-finalization section at the end of this checklist.
+- Corresponding-author and moved-author address tasks moved to the highlighted deferred-finalization section at the end of this checklist.
+- [x] N/A — If group authorship applies, add the group information required in section 3.3. The submission has three individual authors and no named group author.
 
 ## 8. Abstract, keywords, and highlights
 
 ### 8.1 Abstract
 
-- [ ] Keep the abstract at or below 250 words.
+- [x] Keep the abstract at or below 250 words. Verified on 11 December 2026: the latest manuscript abstract contains 193 words.
 - [ ] Make the abstract concise, factual, and understandable without the main article.
 - [ ] State the paper's purpose.
 - [ ] Outline the review procedures or method used.
@@ -761,4 +751,34 @@ Use this map during the final audit. Every substantive heading in the saved guid
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Obtain permission to name acknowledged individuals where appropriate.
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Create a separate Acknowledgements section directly before the reference list.
   - **Dependency/ping for this block:** discuss during the final three-author meeting after the author list is frozen. Determine whether anyone outside the final author list contributed, obtain permission before naming them, and obtain explicit approval before adding acknowledgement wording to the manuscript.
+
+### Final supporting-file editability
+
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Confirm that all text-based supporting files are editable.
+  - **Dependency/ping:** perform after highlights, biography, declarations, and any other supporting files have been finalized, immediately before the upload-package review.
+
+### Title-page author details — linked to final authors, set 1
+
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** List each author's given name and family name accurately.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Match author order to the submission portal exactly.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** If used, place an author's own-script name in parentheses after the English transliteration.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** List affiliations where the work was performed below the author names.
+  - **Dependency/ping:** complete after the three-author names and order are frozen during the final author meeting; use exactly the same names, order, and affiliations in the manuscript and portal.
+
+### Title-page affiliation details — linked to final authors, set 2
+
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Mark author-affiliation links with lowercase superscript letters.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Place the matching lowercase superscript before each affiliation address.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Give the full, independently verifiable institution name or its standard abbreviation.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Give the complete postal address of every affiliation.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Include the country for every affiliation.
+  - **Dependency/ping:** obtain and verify each final author's work-site institution and full postal address during the author meeting, then apply the same affiliation mapping to the title page and portal.
+
+### Title-page corresponding-author details — linked to final authors, set 3
+
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Clearly identify the corresponding author.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Include the corresponding author's publishable email address and confirm that the author understands it will be published.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** If an author has moved, retain the work-site affiliation as the main affiliation.
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** If needed, add the present or permanent address as a footnote using a superscript Arabic numeral.
+  - **Dependency/ping:** resolve during the final author meeting after designating the corresponding author and collecting verified work-site, present-address, and publishable-email details.
 
