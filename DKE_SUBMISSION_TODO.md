@@ -261,7 +261,7 @@ This is the working checklist for bringing the review paper and its submission p
 
 ### 11.2 File types and resolution
 
-- [ ] For each vector drawing, use EPS or PDF and embed fonts or convert text to graphics.
+- [x] N/A — For each vector drawing, use EPS or PDF and embed fonts or convert text to graphics. The current artwork consists of five editable Word-table/text graphics and two PNG diagrams; no vector drawing is used.
 - [x] N/A — For each color or grayscale photograph, use TIFF, JPG, or PNG at 300 dpi or higher. The manuscript contains diagrams/schematics but no photographs.
 - [x] N/A — For a one-column photograph, verify a minimum width of 1063 pixels. No photographs are used.
 - [x] N/A — For a full-page photograph, verify a minimum width of 2244 pixels. No photographs are used.
@@ -275,7 +275,7 @@ This is the working checklist for bringing the review paper and its submission p
 - [ ] Reject and replace any low-resolution artwork.
 - [x] N/A — Enlarge or simplify artwork whose text is disproportionately small. Read-only inspection found the current artwork labels legible and not disproportionately small; resolution compliance remains a separate unchecked requirement.
 - [x] Do not combine unrelated images or graphs into one file. Verified on 11 December 2026: no unrelated images are combined; Figure 6 is a directly related replication-versus-sharding comparison.
-- [ ] If using a combined comparison panel, document why direct comparison requires it.
+- [x] If using a combined comparison panel, document why direct comparison requires it. Verified on 12 December 2026: Figure 6's caption and adjacent explanation explicitly compare replication (copying) with sharding (partitioning), documenting the direct-comparison purpose.
 
 ### 11.3 Color accessibility
 
@@ -291,15 +291,15 @@ This is the working checklist for bringing the review paper and its submission p
 - [ ] Confirm that no specific feature was enhanced, obscured, moved, removed, or introduced.
 - [ ] Confirm that brightness, contrast, or color adjustments did not hide or remove information.
 - [ ] Disclose every nonlinear adjustment, including gamma changes, in the figure legend.
-- [ ] Confirm that AI did not create or alter primary observed or experimental images.
-- [ ] Be ready to supply original data or images if the editor requests them.
+- [x] N/A — Confirm that AI did not create or alter primary observed or experimental images. This narrative review contains no primary observed or experimental images; its artwork is explanatory, illustrative, or reproduced documentation artwork.
+- [x] Be ready to supply original data or images if the editor requests them. Verified on 12 December 2026: Figures 1–4 and 7 remain editable in Word; the exact Figure 5 PNG exists in `visuals/`; Figure 6 has its PNG and generator script.
 
 ### 11.5 Generative AI in artwork
 
 - [ ] Inventory any AI-assisted explanatory image, flowchart, conceptual diagram, schematic, plot, chart, graph, or heatmap.
 - [ ] For an AI-assisted data visualization, preserve the underlying data and reproducible analytical, computational, or statistical method.
-- [ ] Confirm that AI was not used to generate primary observations or experimental images that were not obtained in the research.
-- [ ] Confirm that primary-image brightness, contrast, and color adjustments used established image-processing software.
+- [x] N/A — Confirm that AI was not used to generate primary observations or experimental images that were not obtained in the research. The review contains no primary observations or experimental images.
+- [x] N/A — Confirm that primary-image brightness, contrast, and color adjustments used established image-processing software. No primary experimental image exists or was adjusted.
 - [ ] Verify accuracy and originality of every AI-assisted image.
 - [ ] Add an AI-use disclosure to each affected figure caption.
 - [ ] Include the same qualifying image use in the general GenAI declaration.
@@ -379,7 +379,7 @@ This is the working checklist for bringing the review paper and its submission p
 - [x] Match every in-text citation to one reference-list entry. Verified on 11 December 2026: all in-text citation numbers `[1]`–`[55]` resolve to a reference-list entry.
 - [x] Match every reference-list entry to at least one in-text citation. Verified on 11 December 2026: every reference numbered 1–55 is cited at least once.
 - [x] N/A — Check any abstract citation for full reference details. The abstract contains no citations.
-- [ ] Verify that every cited source exists.
+- [x] Verify that every cited source exists. Completed on 12 December 2026: all 55 cited sources were found through DOI registry, publisher, or official documentation records. Metadata, DOI-link, correction, and URL defects remain separately unchecked.
 - [ ] Verify author names, title, year, venue, volume, issue where applicable, pages or article number, and DOI.
 - [ ] Add DOI links wherever available.
 - [x] Remove duplicate references. Verified on 11 December 2026: no exact duplicate entries were found among the 55 references.
@@ -392,7 +392,7 @@ This is the working checklist for bringing the review paper and its submission p
 
 - [x] Convert in-text citations to numbers in square brackets. Verified on 11 December 2026: in-text citations use numeric square-bracket form.
 - [ ] Number references in order of first appearance.
-- [ ] When naming authors in prose, retain the numeric citation, for example `Author [8]`.
+- [x] When naming authors in prose, retain the numeric citation, for example `Author [8]`. Verified on 12 December 2026 across named-author passages, including Hellerstein et al. `[1]`, Codd `[2]`, DeCandia et al. `[5]`, Tao et al. `[19]`, Kamsky `[26]`, Zhou and Mu `[28]`, and Schultz et al. `[29]`.
 - [ ] Keep reference formatting consistent throughout the initial submission.
 - [ ] Include all applicable bibliographic fields even though the journal applies final styling after acceptance.
 - [ ] Abbreviate journal titles according to the [LTWA](https://portal.issn.org/ltwa).
@@ -415,7 +415,7 @@ This is the working checklist for bringing the review paper and its submission p
 - [ ] Include release or publication date, or `n.d.` if unknown.
 - [ ] Include a DOI or another persistent identifier; use a URL only if no PID exists.
 - [ ] Include the version, or access date if the version is unknown.
-- [ ] Include a bracketed software type if the selected reference format requires it.
+- [x] N/A — Include a bracketed software type if the selected reference format requires it. DKE's selected numeric reference style does not itself require a bracketed software-type label.
 - [ ] If a paper describes the software, cite both the software and the paper.
 
 ### 14.5 Preprint references
@@ -512,7 +512,7 @@ This is the working checklist for bringing the review paper and its submission p
 - [ ] Monitor the corresponding-author email for editorial decisions and revision requests.
 - [ ] Keep author and corresponding-author contact details current.
 - [ ] At revision, follow the decision letter and any new file requirements.
-- [ ] Add or replace supplementary material only at the revision stage if needed.
+- [x] N/A — Add or replace supplementary material only at the revision stage if needed. No supplementary material is used or planned for the current submission; if a later editorial request creates one, this condition must be reopened at revision.
 - [ ] If considering an appeal, read the appeal policy and remember that only one appeal is considered and its decision is final.
 - [ ] If Elsevier offers transfer, review the proposed journal independently before accepting.
 - [ ] If accepting a transfer, revise as needed before completing the destination submission.
@@ -666,6 +666,7 @@ Use this map during the final audit. Every substantive heading in the saved guid
 - **Artwork (remaining Sections 11.1–11.5):** requires manuscript citations, final separate files, compliant re-export/replacement, source confirmation, and AI-use confirmation.
 - **Research data (Section 13):** requires the authors to identify supporting review data, choose sharing/deposition, and approve the data statement.
 - **References (remaining Section 14 items):** requires external metadata validation and manuscript/reference renumbering or normalization where failures are found.
+  - **Verified blockers:** Ref. 3 omits pages 1686–1696; Ref. 4 mixes the 2006 conference entry with the DOI of the 2008 journal version; Ref. 19 needs year normalization; Refs. 5 and 29 are missing known DOIs; Ref. 44 has a published correction; Refs. 12 and 13 use obsolete redirect URLs; DOI strings are not active `https://doi.org/` links; first-citation order begins 1, 2, 3, 5, 4 and therefore requires renumbering.
 - **Biographies and photographs (Section 15):** requires final details, files, and approval from all three authors.
 - **Permissions (remaining Section 16 items):** Figure 5 requires written MongoDB permission or approved replacement; the resulting evidence must be retained.
 - **Initial package (remaining Section 17.1 items):** depends on completion of the manuscript, declarations, artwork, data, biographies, photos, and permissions.
