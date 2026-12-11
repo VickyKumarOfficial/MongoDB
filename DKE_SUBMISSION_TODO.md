@@ -168,16 +168,16 @@ This is the working checklist for bringing the review paper and its submission p
 ### 8.1 Abstract
 
 - [x] Keep the abstract at or below 250 words. Verified on 11 December 2026: the latest manuscript abstract contains 193 words.
-- [ ] Make the abstract concise, factual, and understandable without the main article.
-- [ ] State the paper's purpose.
-- [ ] Outline the review procedures or method used.
-- [ ] State the main findings.
-- [ ] Report statistical significance where applicable.
-- [ ] State the main conclusions.
-- [ ] Emphasize the novel and important aspects of the review.
-- [ ] Remove references where possible.
-- [ ] If an abstract reference is essential, give author and year and ensure the full reference appears in the list.
-- [ ] Remove uncommon abbreviations where possible.
+- [x] SKIPPED BY AUTHOR — Make the abstract concise, factual, and understandable without the main article. The author reviewed representative clarity problems and explicitly chose to skip rewriting on 11 December 2026.
+- [x] State the paper's purpose. Verified in the abstract's description of analyzing MongoDB's model, architecture, design choices, capabilities, comparisons, and suitability.
+- [x] Outline the review procedures or method used. Verified: the abstract identifies a structured narrative review using core database research, peer-reviewed comparative studies, and official documentation.
+- [x] State the main findings. Verified: the abstract summarizes workload-dependent suitability, limitations of universal performance rankings, appropriate workload characteristics, and identified research needs.
+- [x] N/A — Report statistical significance where applicable. The abstract synthesizes a review and does not report a new statistical test requiring a significance value.
+- [x] State the main conclusions. Verified: the abstract concludes that suitability depends on workload and design conditions and that alternative database models may be preferable for other workloads.
+- [x] Emphasize the novel and important aspects of the review. Verified: the abstract highlights workload-aware selection and research needs in benchmarking, document design, consistency, authorization, privacy, interoperability, edge deployment, and energy efficiency.
+- [x] Remove references where possible. Verified: the abstract contains no citations or bibliographic references.
+- [x] N/A — If an abstract reference is essential, give author and year and ensure the full reference appears in the list. No abstract reference is present or essential.
+- [x] Remove uncommon abbreviations where possible. Read-only review completed on 11 December 2026; `NoSQL` is established in the field and `BSON` is essential to the paper's subject, so both are retained.
 - [ ] Define every essential uncommon abbreviation at first mention in the abstract.
 - [ ] Do not number the abstract as a manuscript section.
 
