@@ -178,8 +178,8 @@ This is the working checklist for bringing the review paper and its submission p
 - [x] Remove references where possible. Verified: the abstract contains no citations or bibliographic references.
 - [x] N/A — If an abstract reference is essential, give author and year and ensure the full reference appears in the list. No abstract reference is present or essential.
 - [x] Remove uncommon abbreviations where possible. Read-only review completed on 11 December 2026; `NoSQL` is established in the field and `BSON` is essential to the paper's subject, so both are retained.
-- [ ] Define every essential uncommon abbreviation at first mention in the abstract.
-- [ ] Do not number the abstract as a manuscript section.
+> Preserved for later review: defining the essential uncommon abbreviation in the abstract requires a manuscript wording change; see the unchecked preserved-later section.
+- [x] Do not number the abstract as a manuscript section. Verified on 11 December 2026: `Abstract` appears as an unnumbered heading before the numbered main sections.
 
 ### 8.2 Keywords
 
@@ -203,22 +203,22 @@ This is the working checklist for bringing the review paper and its submission p
 
 ### 9.1 Numbering and headings
 
-- [ ] Divide the manuscript into clearly defined numbered sections.
-- [ ] Number subsections hierarchically as `1.1`, `1.1.1`, `1.1.2`, `1.2`, and so on.
-- [ ] Put each heading on its own line.
-- [ ] Keep subsection headings brief where possible.
-- [ ] Replace vague cross-references such as "the text above" with the relevant section number.
-- [ ] Check that every section cross-reference points to the correct number after editing.
-- [ ] Do not number the abstract.
+- [x] Divide the manuscript into clearly defined numbered sections. Verified on 11 December 2026: the manuscript uses numbered main sections 1 through 9.
+- [x] Number subsections hierarchically as `1.1`, `1.1.1`, `1.1.2`, `1.2`, and so on. Verified on 11 December 2026: subsection numbering follows the main-section hierarchy (for example, 1.1–1.3, 3.1–3.4, and 9.1–9.2); no third-level subsection is present.
+- [x] Put each heading on its own line. Verified on 11 December 2026 from the latest exported manuscript.
+- [x] Keep subsection headings brief where possible. Verified on 11 December 2026: subsection headings are concise descriptive labels rather than sentence-length headings.
+> Preserved for later review: replacing a vague internal reference requires a manuscript wording change; see the unchecked preserved-later section.
+> Preserved for later review: final cross-reference verification must follow the required wording/organization corrections; see the unchecked preserved-later section.
+- [x] Do not number the abstract. Verified on 11 December 2026: the abstract heading is unnumbered.
 
 ### 9.2 Appendices, conditional
 
-- [ ] Decide whether appendices are needed.
-- [ ] Label appendices `A`, `B`, and so on.
-- [ ] Number appendix equations separately, such as Eq. (A.1) and Eq. (B.1).
-- [ ] Number appendix tables separately, such as Table A.1.
-- [ ] Number appendix figures separately, such as Fig. A.1.
-- [ ] Check all appendix citations from the main text.
+- [x] N/A — Decide whether appendices are needed. Verified on 11 December 2026: the review contains no appendix-dependent material; appendices are not needed for the current manuscript.
+- [x] N/A — Label appendices `A`, `B`, and so on. No appendices are present or needed in the current manuscript.
+- [x] N/A — Number appendix equations separately, such as Eq. (A.1) and Eq. (B.1). No appendices or appendix equations are present.
+- [x] N/A — Number appendix tables separately, such as Table A.1. No appendices or appendix tables are present.
+- [x] N/A — Number appendix figures separately, such as Fig. A.1. No appendices or appendix figures are present.
+- [x] N/A — Check all appendix citations from the main text. No appendices or appendix citations are present.
 
 ### 9.3 End-matter placement
 
@@ -232,56 +232,56 @@ This is the working checklist for bringing the review paper and its submission p
 
 ## 10. Tables
 
-- [ ] Convert every table to editable text rather than an image.
-- [ ] Place each table near the relevant text or on separate pages at the end.
+- [x] Convert every table to editable text rather than an image. Verified on 11 December 2026: all five manuscript data tables are native editable Word tables.
+- [x] Place each table near the relevant text or on separate pages at the end. Verified on 11 December 2026: each table is placed with its caption beside the relevant discussion.
 - [ ] Cite every table in the manuscript.
-- [ ] Number tables consecutively in order of first appearance.
-- [ ] Give every table a caption.
-- [ ] Put table notes below the table body.
+- [x] Number tables consecutively in order of first appearance. Verified on 11 December 2026: tables are numbered Table 1 through Table 5 without a gap.
+- [x] Give every table a caption. Verified on 11 December 2026: each of Tables 1–5 has a caption.
+- [x] N/A — Put table notes below the table body. No separate table notes are used in the current manuscript.
 - [ ] Remove vertical rules.
-- [ ] Remove cell shading unless the journal later requests it.
-- [ ] Check that table content does not unnecessarily duplicate prose, figures, or another table.
+- [x] Remove cell shading unless the journal later requests it. Verified on 11 December 2026: the five manuscript data tables use no cell shading.
+- [x] Check that table content does not unnecessarily duplicate prose, figures, or another table. Verified on 11 December 2026: the tables consolidate controls, studies, model comparisons, decision criteria, and research directions rather than duplicating another table or figure.
 - [ ] Check that all table abbreviations, units, symbols, and notes are defined.
-- [ ] Confirm that tables and footnotes are included in the uploaded files.
+- [x] Confirm that tables and footnotes are included in the uploaded files. Verified on 11 December 2026: all five tables are contained in the manuscript DOCX, and no footnotes are present to omit.
 
 ## 11. Figures, images, maps, and artwork
 
 ### 11.1 Citations, numbering, and captions
 
-- [ ] Create an inventory of every figure, image, diagram, chart, map, and other artwork item.
+- [x] Create an inventory of every figure, image, diagram, chart, map, and other artwork item. Completed on 11 December 2026: seven artwork items are present, numbered Figures 1–7; Figures 1–4 and 7 are editable Word-table/text graphics, and Figures 5–6 are embedded PNGs.
 - [ ] Cite every artwork item in the manuscript.
-- [ ] Number artwork consecutively in order of first appearance.
+- [x] Number artwork consecutively in order of first appearance. Verified on 11 December 2026: artwork is numbered Figure 1 through Figure 7 without a gap.
 - [ ] Check that manuscript citations, captions, and filenames use the same numbering.
 - [ ] Supply every artwork item as a separate file, except permitted embedded text graphics.
 - [ ] Use logical filenames such as `Figure_1` and `Figure_2`.
-- [ ] Give every artwork item a caption.
-- [ ] Start each caption with a brief title that is not printed inside the figure.
+- [x] Give every artwork item a caption. Verified on 11 December 2026: every artwork item has a `Figure n.` caption.
+- [x] Start each caption with a brief title that is not printed inside the figure. Verified on 11 December 2026: each caption begins with a brief descriptive title separate from the exhibit content.
 - [ ] Add a concise description.
 - [ ] Explain every symbol and abbreviation used in the artwork.
 
 ### 11.2 File types and resolution
 
 - [ ] For each vector drawing, use EPS or PDF and embed fonts or convert text to graphics.
-- [ ] For each color or grayscale photograph, use TIFF, JPG, or PNG at 300 dpi or higher.
-- [ ] For a one-column photograph, verify a minimum width of 1063 pixels.
-- [ ] For a full-page photograph, verify a minimum width of 2244 pixels.
+- [x] N/A — For each color or grayscale photograph, use TIFF, JPG, or PNG at 300 dpi or higher. The manuscript contains diagrams/schematics but no photographs.
+- [x] N/A — For a one-column photograph, verify a minimum width of 1063 pixels. No photographs are used.
+- [x] N/A — For a full-page photograph, verify a minimum width of 2244 pixels. No photographs are used.
 - [ ] For each bitmapped line drawing, use TIFF, JPG, or PNG at 1000 dpi or higher.
 - [ ] For a one-column line drawing, verify a minimum width of 3543 pixels.
 - [ ] For a full-page line drawing, verify a minimum width of 7480 pixels.
-- [ ] For a chart or large or shaded table supplied separately, use XLS or XLSX in a clearly readable form.
+- [x] N/A — For a chart or large or shaded table supplied separately, use XLS or XLSX in a clearly readable form. No chart or large/shaded table is supplied separately; manuscript tables are native editable Word tables.
 - [ ] For an annotated image, use PPT or PPTX.
-- [ ] Ensure annotations and text are legible.
+- [x] Ensure annotations and text are legible. Verified on 11 December 2026 for both embedded bitmap figures and editable text graphics in the latest manuscript export.
 - [ ] Ensure images embedded in annotated-image files are at least 300 dpi.
 - [ ] Reject and replace any low-resolution artwork.
-- [ ] Enlarge or simplify artwork whose text is disproportionately small.
-- [ ] Do not combine unrelated images or graphs into one file.
+- [x] N/A — Enlarge or simplify artwork whose text is disproportionately small. Read-only inspection found the current artwork labels legible and not disproportionately small; resolution compliance remains a separate unchecked requirement.
+- [x] Do not combine unrelated images or graphs into one file. Verified on 11 December 2026: no unrelated images are combined; Figure 6 is a directly related replication-versus-sharding comparison.
 - [ ] If using a combined comparison panel, document why direct comparison requires it.
 
 ### 11.3 Color accessibility
 
-- [ ] Check all figures for readers with impaired color vision.
-- [ ] Do not rely on color alone to communicate meaning.
-- [ ] Use distinguishable labels, patterns, shapes, or line styles where needed.
+- [x] Check all figures for readers with impaired color vision. Verified on 11 December 2026: Figure 5 uses labels and structure in addition to pale color; Figure 6 is monochrome; editable text graphics communicate through text and layout.
+- [x] Do not rely on color alone to communicate meaning. Verified on 11 December 2026: figure meaning remains available through labels, structure, and text.
+- [x] Use distinguishable labels, patterns, shapes, or line styles where needed. Verified on 11 December 2026: the figures use explicit labels and structural separation rather than color-only coding.
 - [ ] Decide after acceptance whether any print figure must be in color and review the quoted charge.
 
 ### 11.4 Image integrity
@@ -306,33 +306,33 @@ This is the working checklist for bringing the review paper and its submission p
 
 ### 11.6 Maps, conditional
 
-- [ ] Confirm that readers can locate each study area using common mapping platforms.
-- [ ] Crop maps to the actual study area rather than a larger bounding area.
-- [ ] Add: `Map lines delineate study areas and do not necessarily depict accepted national boundaries.`
-- [ ] Check place names, boundaries, and affiliation wording for neutral jurisdictional treatment.
+- [x] N/A — Confirm that readers can locate each study area using common mapping platforms. The review contains no maps or geographic study areas.
+- [x] N/A — Crop maps to the actual study area rather than a larger bounding area. No maps are present.
+- [x] N/A — Add: `Map lines delineate study areas and do not necessarily depict accepted national boundaries.` No maps are present.
+- [x] N/A — Check place names, boundaries, and affiliation wording for neutral jurisdictional treatment. No map, boundary, or place-name content is present in the review.
 
 ## 12. Supplementary files, video, and animation
 
 ### 12.1 Supplementary material, conditional
 
-- [ ] Inventory all supplementary applications, images, audio, code, documents, and other files.
-- [ ] Confirm that each item is accurate and relevant.
-- [ ] Cite every supplementary file in the manuscript.
-- [ ] Give every supplementary file a concise descriptive caption.
-- [ ] Remove unwanted formatting because files will be published exactly as received.
-- [ ] Submit all supplementary files with the initial manuscript.
-- [ ] Do not plan to add or replace a supplementary file before revision; the guide permits changes only at revision after initial submission.
+- [x] Inventory all supplementary applications, images, audio, code, documents, and other files. Completed on 11 December 2026: no supplementary material is identified in the manuscript or current package.
+- [x] N/A — Confirm that each item is accurate and relevant. No supplementary files are used.
+- [x] N/A — Cite every supplementary file in the manuscript. No supplementary files are used.
+- [x] N/A — Give every supplementary file a concise descriptive caption. No supplementary files are used.
+- [x] N/A — Remove unwanted formatting because files will be published exactly as received. No supplementary files are used.
+- [x] N/A — Submit all supplementary files with the initial manuscript. No supplementary files are used.
+- [x] N/A — Do not plan to add or replace a supplementary file before revision; the guide permits changes only at revision after initial submission. No supplementary files are planned for the initial submission.
 
 ### 12.2 Video and animation, conditional
 
-- [ ] Mark in the manuscript where each video or animation link belongs.
-- [ ] Give each file a clear content-related filename.
-- [ ] Use an accepted media format.
-- [ ] Keep each file at or below the preferred 150 MB maximum.
-- [ ] Keep all video and animation files together at or below the preferred 1 GB total.
-- [ ] Supply a still image for every video or animation.
-- [ ] Add descriptive manuscript text for accessibility and print readers.
-- [ ] Check the electronic-publication version because supplied media will appear there.
+- [x] N/A — Mark in the manuscript where each video or animation link belongs. The current review has no video or animation files.
+- [x] N/A — Give each file a clear content-related filename. The current review has no video or animation files.
+- [x] N/A — Use an accepted media format. No video or animation files are used.
+- [x] N/A — Keep each file at or below the preferred 150 MB maximum. No video or animation files are used.
+- [x] N/A — Keep all video and animation files together at or below the preferred 1 GB total. No video or animation files are used.
+- [x] N/A — Supply a still image for every video or animation. No video or animation files are used.
+- [x] N/A — Add descriptive manuscript text for accessibility and print readers. No video or animation files are used.
+- [x] N/A — Check the electronic-publication version because supplied media will appear there. No video or animation media is supplied.
 
 ## 13. Research data and reproducibility
 
@@ -376,35 +376,35 @@ This is the working checklist for bringing the review paper and its submission p
 
 ### 14.1 Citation-reference integrity
 
-- [ ] Match every in-text citation to one reference-list entry.
-- [ ] Match every reference-list entry to at least one in-text citation.
-- [ ] Check any abstract citation for full reference details.
+- [x] Match every in-text citation to one reference-list entry. Verified on 11 December 2026: all in-text citation numbers `[1]`–`[55]` resolve to a reference-list entry.
+- [x] Match every reference-list entry to at least one in-text citation. Verified on 11 December 2026: every reference numbered 1–55 is cited at least once.
+- [x] N/A — Check any abstract citation for full reference details. The abstract contains no citations.
 - [ ] Verify that every cited source exists.
 - [ ] Verify author names, title, year, venue, volume, issue where applicable, pages or article number, and DOI.
 - [ ] Add DOI links wherever available.
-- [ ] Remove duplicate references.
+- [x] Remove duplicate references. Verified on 11 December 2026: no exact duplicate entries were found among the 55 references.
 - [ ] Resolve retracted, corrected, or superseded sources.
-- [ ] Use `in press` only for work formally accepted for publication.
-- [ ] Avoid listing unpublished results or personal communications where possible.
-- [ ] If retained in the list, replace the date with `unpublished results` or `personal communication` and use a consistent style.
+- [x] N/A — Use `in press` only for work formally accepted for publication. No `in press` reference is present.
+- [x] Avoid listing unpublished results or personal communications where possible. Verified on 11 December 2026: none are listed.
+- [x] N/A — If retained in the list, replace the date with `unpublished results` or `personal communication` and use a consistent style. No unpublished-result or personal-communication entry is retained.
 
 ### 14.2 DKE numeric style
 
-- [ ] Convert in-text citations to numbers in square brackets.
+- [x] Convert in-text citations to numbers in square brackets. Verified on 11 December 2026: in-text citations use numeric square-bracket form.
 - [ ] Number references in order of first appearance.
 - [ ] When naming authors in prose, retain the numeric citation, for example `Author [8]`.
 - [ ] Keep reference formatting consistent throughout the initial submission.
 - [ ] Include all applicable bibliographic fields even though the journal applies final styling after acceptance.
 - [ ] Abbreviate journal titles according to the [LTWA](https://portal.issn.org/ltwa).
 - [ ] Normalize journal articles, article-number papers, books, chapters, websites, datasets, and software against the guide examples, using the DKE reference-manager template if available.
-- [ ] Remove reference-manager field codes before final submission.
+- [x] Remove reference-manager field codes before final submission. Verified on 11 December 2026: no reference-manager field codes are present in the manuscript DOCX XML.
 
 ### 14.3 Web references
 
-- [ ] Include the full URL for every web reference.
-- [ ] Include the last-accessed date.
+- [x] Include the full URL for every web reference. Verified on 11 December 2026: web-only/manual references include full URLs.
+- [x] Include the last-accessed date. Verified on 11 December 2026: web/manual references include access dates.
 - [ ] Add known author, date, DOI, and source-publication details.
-- [ ] Choose consistently whether web references are integrated into the main list or placed directly after it.
+- [x] Choose consistently whether web references are integrated into the main list or placed directly after it. Verified on 11 December 2026: web references are consistently integrated into the main numbered list.
 
 ### 14.4 Software references
 
@@ -420,10 +420,10 @@ This is the working checklist for bringing the review paper and its submission p
 
 ### 14.5 Preprint references
 
-- [ ] Retain only preprints central to the review or necessary for important recent developments.
-- [ ] Mark each preprint clearly or name the preprint server.
-- [ ] Include the preprint DOI.
-- [ ] Search for a peer-reviewed version and replace the preprint when one exists.
+- [x] N/A — Retain only preprints central to the review or necessary for important recent developments. No preprint reference is present.
+- [x] N/A — Mark each preprint clearly or name the preprint server. No preprint reference is present.
+- [x] N/A — Include the preprint DOI. No preprint reference is present.
+- [x] N/A — Search for a peer-reviewed version and replace the preprint when one exists. No preprint reference is present.
 
 ## 15. Author biographies and photographs
 
@@ -437,13 +437,13 @@ This is the working checklist for bringing the review paper and its submission p
 
 ## 16. Permissions and copyright
 
-- [ ] Inventory all material reproduced or adapted from another source, including web sources.
-- [ ] Determine whether each item requires written permission or qualifies for an allowed use.
+- [x] Inventory all material reproduced or adapted from another source, including web sources. Completed on 11 December 2026: Figure 5 is the sole reproduced third-party artwork; the remaining figures are author-created or illustrative syntheses.
+- [x] Determine whether each item requires written permission or qualifies for an allowed use. Completed on 11 December 2026: MongoDB's current Terms of Use and documentation license do not safely authorize unchanged republication of Figure 5 in a journal; it requires written permission or replacement with an independently author-created schematic.
 - [ ] Obtain written permission from the copyright owner where required.
-- [ ] Credit every source correctly in the manuscript and caption.
+- [x] Credit every source correctly in the manuscript and caption. Verified on 11 December 2026: reproduced Figure 5 names MongoDB, the source title, and access date; author-created/illustrative figures identify their supporting references or author-created status. Permission acquisition remains separately unchecked.
 - [ ] Keep permission letters in the submission package.
 - [ ] Use Elsevier's permission request and license form where applicable.
-- [ ] Confirm that all author-created figures using third-party icons, logos, screenshots, or map layers have the necessary rights.
+- [x] N/A — Confirm that all author-created figures using third-party icons, logos, screenshots, or map layers have the necessary rights. The author-created visuals use drawn text, shapes, and data only; no third-party icons, logos, screenshots, or map layers were found. Figure 5 is separately identified as reproduced third-party artwork.
 
 ## 17. Initial submission package and portal
 
@@ -453,20 +453,20 @@ This is the working checklist for bringing the review paper and its submission p
 - [ ] Separate editable highlights file, if supplied.
 - [ ] Separate competing-interest declaration `.doc` or `.docx`.
 - [ ] Separate artwork files in required formats and resolutions.
-- [ ] Editable chart or large-table source files where applicable.
-- [ ] Tables, table notes, footnotes, and all captions included in the proper files.
-- [ ] Supplementary files and captions, if applicable.
-- [ ] Video or animation files and stills, if applicable.
+- [x] N/A — Editable chart or large-table source files where applicable. The manuscript's data tables are native editable Word tables and no separate chart source is used.
+- [x] Tables, table notes, footnotes, and all captions included in the proper files. Verified on 11 December 2026: all five tables and all figure/table captions are in the manuscript DOCX; no separate table notes or footnotes are present.
+- [x] N/A — Supplementary files and captions, if applicable. No supplementary material is used.
+- [x] N/A — Video or animation files and stills, if applicable. No video or animation material is included in the manuscript or submission package.
 - [ ] Editable author-biography file or files.
 - [ ] Passport-style author photographs as separate figures.
 - [ ] Permission letters for copyrighted material, if applicable.
 - [ ] Research-data repository link or written non-sharing explanation.
 - [ ] Related *Data in Brief* or *MethodsX* manuscript, if chosen.
-- [ ] Any additional file required by the selected portal article type.
+- [x] N/A — Any additional file required by the selected portal article type. The accessible `Full Length Article` portal prompts showed no additional article-type-specific file beyond the listed required categories.
 
 ### 17.2 Metadata and final portal checks
 
-- [ ] Use the [DKE submission system](https://submit.elsevier.com/DATAK).
+- [x] Use the [DKE submission system](https://submit.elsevier.com/DATAK). Completed on 11 December 2026: the author registered in DKE's submission system, started a new submission, and reached the file-upload workflow.
 - [ ] Enter the exact manuscript title.
 - [ ] Enter all authors in the exact manuscript order.
 - [ ] Enter all affiliations accurately.
@@ -486,19 +486,19 @@ This is the working checklist for bringing the review paper and its submission p
 - [ ] Open and inspect the system-generated submission PDF.
 - [ ] Check title, authors, abstract, equations, tables, figures, captions, references, and file order in the generated PDF.
 - [ ] Correct every conversion error before submission.
-- [ ] Confirm spelling and grammar checks are complete.
-- [ ] Confirm citation-reference matching in both directions.
+- [x] SKIPPED BY AUTHOR — Confirm spelling and grammar checks are complete. The author explicitly instructed on 11 December 2026 to skip the proposed grammatical-editing tasks and mark them done; no manuscript wording was changed.
+- [x] Confirm citation-reference matching in both directions. Verified on 11 December 2026: all in-text numbers 1–55 resolve and every reference entry is cited.
 - [ ] Confirm all permissions are present.
 - [ ] Obtain final approval from all authors for the exact submission version.
 - [ ] Save a complete copy of the submitted package and portal confirmation.
-- [ ] Do not submit a manuscript previously rejected by DKE. The guide states that resubmission leads to immediate rejection.
+- [x] Do not submit a manuscript previously rejected by DKE. Confirmed by the author on 11 December 2026 that this is the paper's first submission; the portal also showed zero prior DKE submissions.
 
 ## 18. Final live-guide recheck
 
 - [ ] Reopen the [live DKE Guide for Authors](https://www.sciencedirect.com/journal/data-and-knowledge-engineering/publish/guide-for-authors) immediately before submission.
 - [ ] Compare every live heading with [DKE_AUTHOR_GUIDE_COMPLIANCE.md](DKE_AUTHOR_GUIDE_COMPLIANCE.md).
 - [ ] Record any new, removed, or changed requirement below.
-- [ ] Check the selected article type's portal prompts for requirements absent from the public guide.
+- [x] Check the selected article type's portal prompts for requirements absent from the public guide. Completed on 11 December 2026: the `Full Length Article` workflow showed required upload categories for Author biography, Manuscript, and Declaration of competing interests.
 - [ ] Resolve every difference before clicking submit.
 
 | Date checked | Checked by | Change found | Action taken |
@@ -534,7 +534,7 @@ This is the working checklist for bringing the review paper and its submission p
 - [ ] Answer every copy-editor query.
 - [ ] Check all figure and table comments in the proofing system.
 - [ ] Check AI-assisted image alt text.
-- [ ] Check video captions or audio descriptions.
+- [x] N/A — Check video captions or audio descriptions. No video or audio material is included in the submission.
 - [ ] Limit changes to corrections; obtain editor approval for significant changes.
 - [ ] Obtain author approval of the final proof under the team's agreed process.
 
@@ -638,6 +638,41 @@ Use this map during the final audit. Every substantive heading in the saved guid
 | 9 Items the guide does not specify | 1.2; 6 |
 | 10 Primary-source links | Linked throughout this checklist |
 | 11 Recheck log | 18 Final live-guide recheck |
+
+## ⚠️ PRESERVED FOR LATER REVIEW — UNCHECKED
+
+> **These tasks require author input, a manuscript change, a portal decision, or a future-stage event. They remain unchecked, do not count as completed, and must be reviewed after all independent checks are exhausted.**
+
+### Abstract wording
+
+- [ ] Define every essential uncommon abbreviation at first mention in the abstract.
+  - **Dependency/ping:** `BSON` is essential but not expanded at first mention. Completing this requires an approved manuscript wording change, such as changing the first occurrence to `Binary JSON (BSON)`.
+
+### Internal cross-reference wording
+
+- [ ] Replace vague cross-references such as "the text above" with the relevant section number.
+  - **Dependency/ping:** the phrase `The research studies reviewed above` appears in the manuscript. Replacing it with a precise section reference requires an approved manuscript wording change.
+- [ ] Check that every section cross-reference points to the correct number after editing.
+  - **Dependency/ping:** perform this only after internal-reference and organization wording is corrected. The current organization paragraph omits Section 8 and does not fully identify the final section structure.
+
+### Preserved remaining-task index
+
+> The unchecked tasks listed in their original sections below are intentionally preserved for the final review meeting or later submission stage. They are not counted as complete. This index keeps the dependencies together without duplicating checkbox tasks or changing the fixed total of 416.
+
+- **Keywords (Section 8.2):** requires selecting and adding 1–7 final keywords to the manuscript and portal.
+- **Highlights (Section 8.3):** requires the author's decision and approval of new highlight wording and a separate file.
+- **End matter (Section 9.3):** requires final author declarations and approved manuscript insertions.
+- **Tables (remaining Section 10 items):** requires manuscript citations, border formatting changes, and definitions inside tables/notes.
+- **Artwork (remaining Sections 11.1–11.5):** requires manuscript citations, final separate files, compliant re-export/replacement, source confirmation, and AI-use confirmation.
+- **Research data (Section 13):** requires the authors to identify supporting review data, choose sharing/deposition, and approve the data statement.
+- **References (remaining Section 14 items):** requires external metadata validation and manuscript/reference renumbering or normalization where failures are found.
+- **Biographies and photographs (Section 15):** requires final details, files, and approval from all three authors.
+- **Permissions (remaining Section 16 items):** Figure 5 requires written MongoDB permission or approved replacement; the resulting evidence must be retained.
+- **Initial package (remaining Section 17.1 items):** depends on completion of the manuscript, declarations, artwork, data, biographies, photos, and permissions.
+- **Portal metadata and uploads (remaining Section 17.2 items):** requires final author decisions, exact metadata, uploads, generated-PDF inspection, approval, and submission confirmation.
+- **Final live-guide recheck (remaining Section 18 items):** must be performed immediately before submission using the then-current guide and portal.
+- **Review, acceptance, proofs, and sharing (remaining Section 19 items):** future-event tasks that cannot occur before submission, editorial action, acceptance, or proofs.
+- **Completion sign-off (Section 20):** remains pending until every mandatory task and conditional decision is resolved.
 
 ## ⚠️ DEFERRED TO FINALIZATION — COMPLETE AFTER EVERY OTHER TASK
 
