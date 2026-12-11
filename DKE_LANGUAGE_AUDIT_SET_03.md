@@ -43,3 +43,7 @@ These are not isolated typographical errors. They occur across several sections 
 - Professional or careful expert language editing is recommended before submission.
 - Actual corrections require author approval because they would change manuscript wording.
 
+## Author decision
+
+On 11 December 2026, after reviewing representative before-and-after examples, the author explicitly chose to skip the proposed grammatical and terminology corrections and instructed that the three correction tasks be marked done. No language changes were applied to the manuscript.
+

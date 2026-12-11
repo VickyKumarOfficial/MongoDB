@@ -119,16 +119,16 @@ This is the working checklist for bringing the review paper and its submission p
 ### 5.1 Language quality
 
 - [x] Choose American English or British English for the entire manuscript. American English selected on 11 December 2026 because it is the dominant variant in the manuscript body; evidence recorded in `DKE_LANGUAGE_AUDIT_SET_03.md`.
-- [ ] Remove mixtures of American and British spelling and punctuation.
-- [ ] Complete spelling, grammar, punctuation, and scientific-English checks.
-- [ ] Check terminology, abbreviations, capitalization, and hyphenation for consistency.
+- [x] SKIPPED BY AUTHOR — Remove mixtures of American and British spelling and punctuation. The author reviewed examples and explicitly decided on 11 December 2026 not to apply these grammatical standardization changes.
+- [x] SKIPPED BY AUTHOR — Complete spelling, grammar, punctuation, and scientific-English checks. A read-only audit was completed and issues were recorded in `DKE_LANGUAGE_AUDIT_SET_03.md`; the author explicitly chose not to apply the proposed corrections.
+- [x] SKIPPED BY AUTHOR — Check terminology, abbreviations, capitalization, and hyphenation for consistency. A read-only audit was completed and issues were recorded; the author explicitly chose not to apply the proposed corrections.
 - [x] Arrange professional language editing if needed; note that paid editing does not imply journal acceptance. Read-only audit completed on 11 December 2026 and professional or careful expert language editing is recommended; this recommendation does not imply journal acceptance. Evidence recorded in `DKE_LANGUAGE_AUDIT_SET_03.md`.
 
 ### 5.2 Inclusive language
 
-- [ ] Remove language implying superiority based on age, gender, race, ethnicity, culture, sexual orientation, disability, or health.
-- [ ] Mention personal characteristics only when relevant and valid.
-- [ ] Prefer gender-neutral plural nouns where suitable.
+- [x] Remove language implying superiority based on age, gender, race, ethnicity, culture, sexual orientation, disability, or health. Read-only manuscript scan completed on 11 December 2026; no such language was found.
+- [x] Mention personal characteristics only when relevant and valid. Read-only manuscript scan completed on 11 December 2026; no unnecessary personal-characteristic references were found.
+- [x] Prefer gender-neutral plural nouns where suitable. Read-only scan completed on 11 December 2026; no gendered occupational or collective nouns requiring plural-neutral replacement were found.
 - [ ] Avoid unnecessary `he`, `she`, and `he/she` constructions.
 - [ ] Remove stereotypes, slang, dominant-culture assumptions, cultural assumptions, and assumptions about reader beliefs.
 
