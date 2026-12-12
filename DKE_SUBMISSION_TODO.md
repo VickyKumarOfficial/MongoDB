@@ -296,11 +296,11 @@ This is the working checklist for bringing the review paper and its submission p
 
 ### 11.5 Generative AI in artwork
 
-- [ ] Inventory any AI-assisted explanatory image, flowchart, conceptual diagram, schematic, plot, chart, graph, or heatmap.
-- [ ] For an AI-assisted data visualization, preserve the underlying data and reproducible analytical, computational, or statistical method.
+- [x] Inventory any AI-assisted explanatory image, flowchart, conceptual diagram, schematic, plot, chart, graph, or heatmap. Completed on 12 December 2026: Figures 1–4, 6, and 7 are author-created explanatory graphics potentially prepared with AI assistance; Figure 5 is a credited, unchanged MongoDB source image.
+- [x] N/A — For an AI-assisted data visualization, preserve the underlying data and reproducible analytical, computational, or statistical method. The figures are conceptual/explanatory rather than empirical data visualizations; editable Word content and available generator scripts are retained.
 - [x] N/A — Confirm that AI was not used to generate primary observations or experimental images that were not obtained in the research. The review contains no primary observations or experimental images.
 - [x] N/A — Confirm that primary-image brightness, contrast, and color adjustments used established image-processing software. No primary experimental image exists or was adjusted.
-- [ ] Verify accuracy and originality of every AI-assisted image.
+- [x] Verify accuracy and originality of every AI-assisted image. Read-only verification completed on 12 December 2026: the author-created figures were checked against their labels, manuscript explanations, cited technical bases, and retained source assets; the only reproduced external artwork, Figure 5, is separately credited and excluded from the AI-assisted inventory.
 - [ ] Add an AI-use disclosure to each affected figure caption.
 - [ ] Include the same qualifying image use in the general GenAI declaration.
 
@@ -338,8 +338,8 @@ This is the working checklist for bringing the review paper and its submission p
 
 ### 13.1 Mandatory Option C decision
 
-- [ ] Identify all research data supporting the review's findings, including extraction sheets, coded evidence, software, code, models, algorithms, protocols, and methods where applicable.
-- [ ] Decide which items must be deposited to validate the paper's findings.
+- [x] Identify all research data supporting the review's findings, including extraction sheets, coded evidence, software, code, models, algorithms, protocols, and methods where applicable. Inventory completed on 12 December 2026: the repository contains the `MongoDB_Research_Tracker.xlsx` search/source/evidence workbook, contributor research-note and source-evaluation files, key-finding files, section drafts, manuscript-audit scripts, and figure-generator scripts/source assets. Repository selection, rights screening, deposition, and the data-availability statement remain separate pending tasks.
+- [x] Decide which items must be deposited to validate the paper's findings. Minimum validation package defined on 12 December 2026: the research-tracker workbook, source-screening/search-log and evidence-matrix content, contributor research-note/source-evaluation files, and key-finding files. Section drafts, manuscript-editing utilities, screenshots, and purely presentational figure files are not required to validate the review findings; figure-generator scripts may be included as optional reproducibility material.
 - [ ] Select an appropriate trusted repository.
 - [ ] Check repository licensing, access, confidentiality, and retention terms.
 - [ ] Remove or protect confidential, personal, copyrighted, or restricted material.
