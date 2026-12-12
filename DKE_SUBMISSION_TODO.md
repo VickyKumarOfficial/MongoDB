@@ -256,7 +256,7 @@ This is the working checklist for bringing the review paper and its submission p
 - [x] Use logical filenames such as `Figure_1` and `Figure_2`. Verified on 12 December 2026: the separately supplied bitmap files use the logical matching names `Figure_5.png` and `Figure_6.png`.
 - [x] Give every artwork item a caption. Verified on 11 December 2026: every artwork item has a `Figure n.` caption.
 - [x] Start each caption with a brief title that is not printed inside the figure. Verified on 11 December 2026: each caption begins with a brief descriptive title separate from the exhibit content.
-- [ ] Add a concise description.
+- [x] Add a concise description. Verified on 12 December 2026: Figures 1–7 each have a concise description; author-approved descriptions were added for Figures 2, 3, 5, 6, and 7, while the existing descriptions for Figures 1 and 4 were retained.
 - [ ] Explain every symbol and abbreviation used in the artwork.
 
 ### 11.2 File types and resolution
