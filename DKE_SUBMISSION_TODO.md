@@ -183,10 +183,10 @@ This is the working checklist for bringing the review paper and its submission p
 
 ### 8.2 Keywords
 
-- [ ] Supply between 1 and 7 keywords.
-- [ ] Write all keywords in English.
-- [ ] Avoid keyword phrases constructed with `and` or `of` where possible.
-- [ ] Use abbreviations only if firmly established in the field.
+- [x] Supply between 1 and 7 keywords. Completed on 12 December 2026: seven keywords were inserted directly after the abstract.
+- [x] Write all keywords in English. Verified on 12 December 2026.
+- [x] Avoid keyword phrases constructed with `and` or `of` where possible. Verified on 12 December 2026: none of the seven selected keyword phrases uses `and` or `of`.
+- [x] Use abbreviations only if firmly established in the field. Verified on 12 December 2026: `NoSQL` is the only abbreviated keyword and is firmly established in the database field.
 - [ ] Match keywords in the manuscript and portal metadata.
 
 ### 8.3 Highlights, recommended
