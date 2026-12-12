@@ -257,7 +257,7 @@ This is the working checklist for bringing the review paper and its submission p
 - [x] Give every artwork item a caption. Verified on 11 December 2026: every artwork item has a `Figure n.` caption.
 - [x] Start each caption with a brief title that is not printed inside the figure. Verified on 11 December 2026: each caption begins with a brief descriptive title separate from the exhibit content.
 - [x] Add a concise description. Verified on 12 December 2026: Figures 1–7 each have a concise description; author-approved descriptions were added for Figures 2, 3, 5, 6, and 7, while the existing descriptions for Figures 1 and 4 were retained.
-- [ ] Explain every symbol and abbreviation used in the artwork.
+- [ ] Explain every symbol and abbreviation used in the artwork. Read-only audit on 12 December 2026 found unresolved items that require approved caption/artwork wording: Figure 1 (`BSON`, `DBMS`, `ObjectId`, `ISODate`); Figure 2 (`qty`, `PK`, `FK`, `$lookup`); Figure 3 (`TCP` and the directional arrows); Figure 5 (`N` and ellipses); Figure 6 (`oplog`); and Figure 7 (`↓` and `↺`). Figure 4's order/item notation and Figure 6's panel/data-group/asterisk notation are already explained.
 
 ### 11.2 File types and resolution
 
@@ -265,9 +265,9 @@ This is the working checklist for bringing the review paper and its submission p
 - [x] N/A — For each color or grayscale photograph, use TIFF, JPG, or PNG at 300 dpi or higher. The manuscript contains diagrams/schematics but no photographs.
 - [x] N/A — For a one-column photograph, verify a minimum width of 1063 pixels. No photographs are used.
 - [x] N/A — For a full-page photograph, verify a minimum width of 2244 pixels. No photographs are used.
-- [ ] For each bitmapped line drawing, use TIFF, JPG, or PNG at 1000 dpi or higher.
-- [ ] For a one-column line drawing, verify a minimum width of 3543 pixels.
-- [ ] For a full-page line drawing, verify a minimum width of 7480 pixels.
+- [ ] For each bitmapped line drawing, use TIFF, JPG, or PNG at 1000 dpi or higher. Read-only audit on 12 December 2026: both separate PNG files report 72 dpi, so this remains unresolved.
+- [ ] For a one-column line drawing, verify a minimum width of 3543 pixels. Read-only audit on 12 December 2026: Figure 5 is 960 px wide and Figure 6 is 1800 px wide, both below 3543 px.
+- [ ] For a full-page line drawing, verify a minimum width of 7480 pixels. Read-only audit on 12 December 2026: neither separate PNG reaches 7480 px; applicability depends on the final reproduction width.
 - [x] N/A — For a chart or large or shaded table supplied separately, use XLS or XLSX in a clearly readable form. No chart or large/shaded table is supplied separately; manuscript tables are native editable Word tables.
 - [ ] For an annotated image, use PPT or PPTX.
 - [x] Ensure annotations and text are legible. Verified on 11 December 2026 for both embedded bitmap figures and editable text graphics in the latest manuscript export.
