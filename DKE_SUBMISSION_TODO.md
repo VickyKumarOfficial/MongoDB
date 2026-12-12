@@ -234,14 +234,14 @@ This is the working checklist for bringing the review paper and its submission p
 
 - [x] Convert every table to editable text rather than an image. Verified on 11 December 2026: all five manuscript data tables are native editable Word tables.
 - [x] Place each table near the relevant text or on separate pages at the end. Verified on 11 December 2026: each table is placed with its caption beside the relevant discussion.
-- [ ] Cite every table in the manuscript.
+- [x] Cite every table in the manuscript. Verified on 12 December 2026: Tables 1–5 are each introduced by an in-text sentence immediately before the corresponding table caption.
 - [x] Number tables consecutively in order of first appearance. Verified on 11 December 2026: tables are numbered Table 1 through Table 5 without a gap.
 - [x] Give every table a caption. Verified on 11 December 2026: each of Tables 1–5 has a caption.
 - [x] N/A — Put table notes below the table body. No separate table notes are used in the current manuscript.
 - [ ] Remove vertical rules.
 - [x] Remove cell shading unless the journal later requests it. Verified on 11 December 2026: the five manuscript data tables use no cell shading.
 - [x] Check that table content does not unnecessarily duplicate prose, figures, or another table. Verified on 11 December 2026: the tables consolidate controls, studies, model comparisons, decision criteria, and research directions rather than duplicating another table or figure.
-- [ ] Check that all table abbreviations, units, symbols, and notes are defined.
+- [x] Check that all table abbreviations, units, symbols, and notes are defined. Verified on 12 December 2026; table abbreviations were expanded at first use, including TLS, CRUD, YCSB, AWS, p50, p95, PK, FK, AIS, and IIoT.
 - [x] Confirm that tables and footnotes are included in the uploaded files. Verified on 11 December 2026: all five tables are contained in the manuscript DOCX, and no footnotes are present to omit.
 
 ## 11. Figures, images, maps, and artwork
