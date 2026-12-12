@@ -269,9 +269,9 @@ This is the working checklist for bringing the review paper and its submission p
 - [ ] For a one-column line drawing, verify a minimum width of 3543 pixels. Read-only audit on 12 December 2026: Figure 5 is 960 px wide and Figure 6 is 1800 px wide, both below 3543 px.
 - [ ] For a full-page line drawing, verify a minimum width of 7480 pixels. Read-only audit on 12 December 2026: neither separate PNG reaches 7480 px; applicability depends on the final reproduction width.
 - [x] N/A — For a chart or large or shaded table supplied separately, use XLS or XLSX in a clearly readable form. No chart or large/shaded table is supplied separately; manuscript tables are native editable Word tables.
-- [ ] For an annotated image, use PPT or PPTX.
+- [x] N/A — For an annotated image, use PPT or PPTX. The manuscript uses editable text/table graphics and standalone diagrams, not photographs or screenshots with overlay annotations.
 - [x] Ensure annotations and text are legible. Verified on 11 December 2026 for both embedded bitmap figures and editable text graphics in the latest manuscript export.
-- [ ] Ensure images embedded in annotated-image files are at least 300 dpi.
+- [x] N/A — Ensure images embedded in annotated-image files are at least 300 dpi. No annotated-image file is used.
 - [ ] Reject and replace any low-resolution artwork.
 - [x] N/A — Enlarge or simplify artwork whose text is disproportionately small. Read-only inspection found the current artwork labels legible and not disproportionately small; resolution compliance remains a separate unchecked requirement.
 - [x] Do not combine unrelated images or graphs into one file. Verified on 11 December 2026: no unrelated images are combined; Figure 6 is a directly related replication-versus-sharding comparison.
@@ -286,11 +286,11 @@ This is the working checklist for bringing the review paper and its submission p
 
 ### 11.4 Image integrity
 
-- [ ] Preserve original, unprocessed source material for every research image.
-- [ ] Link figure data to the original data or source file.
-- [ ] Confirm that no specific feature was enhanced, obscured, moved, removed, or introduced.
-- [ ] Confirm that brightness, contrast, or color adjustments did not hide or remove information.
-- [ ] Disclose every nonlinear adjustment, including gamma changes, in the figure legend.
+- [x] Preserve original, unprocessed source material for every research image. Verified on 12 December 2026: the reproduced Figure 5 source PNG is retained; the author-created figures retain editable Word content and/or generator scripts and PNG outputs.
+- [x] Link figure data to the original data or source file. Verified on 12 December 2026: Figure 5 identifies and cites its MongoDB source; Figures 1–4, 6, and 7 are explanatory author-created graphics with cited bases, and their editable content or generator sources are retained.
+- [x] N/A — Confirm that no specific feature was enhanced, obscured, moved, removed, or introduced. The manuscript contains no primary research image; Figure 5 is identified as reproduced unchanged and the remaining figures are explanatory graphics.
+- [x] N/A — Confirm that brightness, contrast, or color adjustments did not hide or remove information. No primary research image or evidentiary photograph is used.
+- [x] N/A — Disclose every nonlinear adjustment, including gamma changes, in the figure legend. No nonlinear image adjustment was applied to primary or evidentiary image data.
 - [x] N/A — Confirm that AI did not create or alter primary observed or experimental images. This narrative review contains no primary observed or experimental images; its artwork is explanatory, illustrative, or reproduced documentation artwork.
 - [x] Be ready to supply original data or images if the editor requests them. Verified on 12 December 2026: Figures 1–4 and 7 remain editable in Word; the exact Figure 5 PNG exists in `visuals/`; Figure 6 has its PNG and generator script.
 
