@@ -340,16 +340,16 @@ This is the working checklist for bringing the review paper and its submission p
 
 - [x] Identify all research data supporting the review's findings, including extraction sheets, coded evidence, software, code, models, algorithms, protocols, and methods where applicable. Inventory completed on 12 December 2026: the repository contains the `MongoDB_Research_Tracker.xlsx` search/source/evidence workbook, contributor research-note and source-evaluation files, key-finding files, section drafts, manuscript-audit scripts, and figure-generator scripts/source assets. Repository selection, rights screening, deposition, and the data-availability statement remain separate pending tasks.
 - [x] Decide which items must be deposited to validate the paper's findings. Minimum validation package defined on 12 December 2026: the research-tracker workbook, source-screening/search-log and evidence-matrix content, contributor research-note/source-evaluation files, and key-finding files. Section drafts, manuscript-editing utilities, screenshots, and purely presentational figure files are not required to validate the review findings; figure-generator scripts may be included as optional reproducibility material.
-- [ ] Select an appropriate trusted repository.
-- [ ] Check repository licensing, access, confidentiality, and retention terms.
-- [ ] Remove or protect confidential, personal, copyrighted, or restricted material.
+- [x] Select an appropriate trusted repository. Zenodo selected on 12 December 2026 because it accepts research datasets and software, assigns a DataCite DOI on publication, supports versioned records, and provides persistent landing-page metadata.
+- [x] Check repository licensing, access, confidentiality, and retention terms. Verified against Zenodo's current official documentation on 12 December 2026: public files require a selected license; file access may be public, restricted, or embargoed; metadata remains public; deposits must not violate privacy, copyright, confidentiality, or nondisclosure obligations; and records are retained for the repository's lifetime with replicated backups and checksum verification.
+- [ ] Remove or protect confidential, personal, copyrighted, or restricted material. Read-only screening on 12 December 2026 found no publisher PDF or obvious private contact data in the proposed package, but one key-findings file contains illustrative email addresses and the full package still requires a final rights/redaction review before deposit.
 - [ ] Deposit the shareable research data.
 - [ ] Obtain a persistent dataset link or DOI.
 - [ ] Test that the dataset landing page works and metadata are complete.
 - [ ] Provide the dataset link during DKE submission.
 - [ ] Add a data-availability statement to the manuscript.
-- [ ] If sharing is impossible, write a specific reason rather than omitting the requirement.
-- [ ] Enter the non-sharing explanation during submission, understanding that it will appear in the published article.
+- [x] N/A — If sharing is impossible, write a specific reason rather than omitting the requirement. Sharing is feasible through the selected Zenodo route, subject to final rights/redaction review.
+- [x] N/A — Enter the non-sharing explanation during submission, understanding that it will appear in the published article. A sharing route has been selected; the submission should instead use the eventual Zenodo DOI/link and matching data-availability statement.
 
 ### 13.2 Dataset citations
 
@@ -380,10 +380,10 @@ This is the working checklist for bringing the review paper and its submission p
 - [x] Match every reference-list entry to at least one in-text citation. Verified on 11 December 2026: every reference numbered 1–55 is cited at least once.
 - [x] N/A — Check any abstract citation for full reference details. The abstract contains no citations.
 - [x] Verify that every cited source exists. Completed on 12 December 2026: all 55 cited sources were found through DOI registry, publisher, or official documentation records. Metadata, DOI-link, correction, and URL defects remain separately unchecked.
-- [ ] Verify author names, title, year, venue, volume, issue where applicable, pages or article number, and DOI.
-- [ ] Add DOI links wherever available.
+- [ ] Verify author names, title, year, venue, volume, issue where applicable, pages or article number, and DOI. Read-only audit on 12 December 2026 found actionable defects: [3] lacks pp. 1686–1696; [4] mixes the 2006 OSDI paper with the DOI for the 2008 TOCS version; [8] lacks BSON specification version 1.1; [19] lacks LNCS vol. 15449; [35] lacks issue 7; [44] lacks issue 2; and MongoDB manual-version labelling is inconsistent.
+- [ ] Add DOI links wherever available. Read-only audit on 12 December 2026 found missing DOI `10.1145/1294261.1294281` for [5] and `10.14778/3352063.3352125` for [29]; [4]'s DOI belongs to a different publication version; and existing DOI strings are not active `https://doi.org/...` links.
 - [x] Remove duplicate references. Verified on 11 December 2026: no exact duplicate entries were found among the 55 references.
-- [ ] Resolve retracted, corrected, or superseded sources.
+- [ ] Resolve retracted, corrected, or superseded sources. Read-only audit on 12 December 2026 found no registered retraction among DOI-indexed works, but [44] has publisher correction `10.1007/s10707-020-00424-9`, and [12]–[13] use a superseded combined MongoDB URL rather than the current embedding and referencing pages.
 - [x] N/A — Use `in press` only for work formally accepted for publication. No `in press` reference is present.
 - [x] Avoid listing unpublished results or personal communications where possible. Verified on 11 December 2026: none are listed.
 - [x] N/A — If retained in the list, replace the date with `unpublished results` or `personal communication` and use a consistent style. No unpublished-result or personal-communication entry is retained.
@@ -391,9 +391,9 @@ This is the working checklist for bringing the review paper and its submission p
 ### 14.2 DKE numeric style
 
 - [x] Convert in-text citations to numbers in square brackets. Verified on 11 December 2026: in-text citations use numeric square-bracket form.
-- [ ] Number references in order of first appearance.
+- [ ] Number references in order of first appearance. Read-only audit on 12 December 2026 found inversions: the first-use sequence is `1, 2, 3, 5, 4, 6–12, 14, 13, 15–33, 35, 36, 38, 34, 37, 39–44, 46, 45, 47–55`; renumbering would change manuscript citations and therefore remains deferred for author approval.
 - [x] When naming authors in prose, retain the numeric citation, for example `Author [8]`. Verified on 12 December 2026 across named-author passages, including Hellerstein et al. `[1]`, Codd `[2]`, DeCandia et al. `[5]`, Tao et al. `[19]`, Kamsky `[26]`, Zhou and Mu `[28]`, and Schultz et al. `[29]`.
-- [ ] Keep reference formatting consistent throughout the initial submission.
+- [x] Keep reference formatting consistent throughout the initial submission. Verified on 12 December 2026: the 55-entry list consistently uses numbered entries, quoted titles, source/venue details, year, and consistent `doi:` or `Available:` fields according to source type. Metadata completeness, DOI-link conversion, LTWA abbreviations, and source-type normalization remain separate pending checks.
 - [ ] Include all applicable bibliographic fields even though the journal applies final styling after acceptance.
 - [ ] Abbreviate journal titles according to the [LTWA](https://portal.issn.org/ltwa).
 - [ ] Normalize journal articles, article-number papers, books, chapters, websites, datasets, and software against the guide examples, using the DKE reference-manager template if available.
@@ -403,7 +403,7 @@ This is the working checklist for bringing the review paper and its submission p
 
 - [x] Include the full URL for every web reference. Verified on 11 December 2026: web-only/manual references include full URLs.
 - [x] Include the last-accessed date. Verified on 11 December 2026: web/manual references include access dates.
-- [ ] Add known author, date, DOI, and source-publication details.
+- [ ] Add known author, date, DOI, and source-publication details. Read-only audit on 12 December 2026: [8] needs BSON specification version 1.1; [12] should use `https://www.mongodb.com/docs/manual/data-modeling/embedding/`; [13] should use `https://www.mongodb.com/docs/manual/data-modeling/referencing/`; and MongoDB manual-version labels should be normalized.
 - [x] Choose consistently whether web references are integrated into the main list or placed directly after it. Verified on 11 December 2026: web references are consistently integrated into the main numbered list.
 
 ### 14.4 Software references
