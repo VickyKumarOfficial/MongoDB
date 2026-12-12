@@ -249,7 +249,7 @@ This is the working checklist for bringing the review paper and its submission p
 ### 11.1 Citations, numbering, and captions
 
 - [x] Create an inventory of every figure, image, diagram, chart, map, and other artwork item. Completed on 11 December 2026: seven artwork items are present, numbered Figures 1–7; Figures 1–4 and 7 are editable Word-table/text graphics, and Figures 5–6 are embedded PNGs.
-- [ ] Cite every artwork item in the manuscript.
+- [x] Cite every artwork item in the manuscript. Verified on 12 December 2026: Figures 1–7 are each cited by an author-approved in-text sentence immediately before the corresponding figure caption.
 - [x] Number artwork consecutively in order of first appearance. Verified on 11 December 2026: artwork is numbered Figure 1 through Figure 7 without a gap.
 - [ ] Check that manuscript citations, captions, and filenames use the same numbering.
 - [ ] Supply every artwork item as a separate file, except permitted embedded text graphics.
