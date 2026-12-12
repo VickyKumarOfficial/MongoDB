@@ -191,13 +191,13 @@ This is the working checklist for bringing the review paper and its submission p
 
 ### 8.3 Highlights, recommended
 
-- [ ] Decide to provide highlights unless there is a specific reason not to.
-- [ ] Write 3 to 5 highlight bullets.
-- [ ] Keep every bullet at or below 85 characters, including spaces.
-- [ ] Focus highlights on novel results and new methods.
-- [ ] Put highlights in a separate editable file.
-- [ ] Include the word `highlights` in its filename.
-- [ ] Count characters programmatically before upload.
+- [x] Decide to provide highlights unless there is a specific reason not to. The author approved creation on 12 December 2026.
+- [x] Write 3 to 5 highlight bullets. Completed on 12 December 2026: five bullets are present.
+- [x] Keep every bullet at or below 85 characters, including spaces. Verified counts: 70, 73, 74, 71, and 76 characters.
+- [x] Focus highlights on novel results and new methods. The bullets summarize the review's workload-aware perspective, modelling analysis, performance interpretation, selection findings, and research gaps.
+- [x] Put highlights in a separate editable file. Created as a separate editable Google Doc: https://docs.google.com/document/d/1hEvijIP-1LeC7ZpyHdp5-5B-ezS8Mg-rS_FhzHgGntA/edit?tab=t.0
+- [x] Include the word `highlights` in its filename. The Google Doc is named `Highlights`.
+- [x] Count characters programmatically before upload. Completed on 12 December 2026; all five bullets are below the 85-character limit.
 
 ## 9. Article structure and end matter
 
