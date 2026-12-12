@@ -251,9 +251,9 @@ This is the working checklist for bringing the review paper and its submission p
 - [x] Create an inventory of every figure, image, diagram, chart, map, and other artwork item. Completed on 11 December 2026: seven artwork items are present, numbered Figures 1–7; Figures 1–4 and 7 are editable Word-table/text graphics, and Figures 5–6 are embedded PNGs.
 - [x] Cite every artwork item in the manuscript. Verified on 12 December 2026: Figures 1–7 are each cited by an author-approved in-text sentence immediately before the corresponding figure caption.
 - [x] Number artwork consecutively in order of first appearance. Verified on 11 December 2026: artwork is numbered Figure 1 through Figure 7 without a gap.
-- [ ] Check that manuscript citations, captions, and filenames use the same numbering. Read-only audit completed on 12 December 2026: the live manuscript's Figure 1–7 citations and captions match, but the two embedded bitmap files use internal names `image1.png` and `image2.png`, and the available source artwork filenames do not yet use matching `Figure_5` and `Figure_6` numbering. This requirement remains open until correctly numbered submission files are prepared.
-- [ ] Supply every artwork item as a separate file, except permitted embedded text graphics.
-- [ ] Use logical filenames such as `Figure_1` and `Figure_2`.
+- [x] Check that manuscript citations, captions, and filenames use the same numbering. Verified on 12 December 2026: the live manuscript's Figure 1–7 citations and captions match, and the separately supplied bitmap artwork files are named `Figure_5.png` and `Figure_6.png`.
+- [x] Supply every artwork item as a separate file, except permitted embedded text graphics. Completed on 12 December 2026: the two bitmap artwork items were extracted without modifying the manuscript and saved separately as `submission_artwork/Figure_5.png` and `submission_artwork/Figure_6.png`; Figures 1–4 and 7 remain permitted editable embedded text graphics.
+- [x] Use logical filenames such as `Figure_1` and `Figure_2`. Verified on 12 December 2026: the separately supplied bitmap files use the logical matching names `Figure_5.png` and `Figure_6.png`.
 - [x] Give every artwork item a caption. Verified on 11 December 2026: every artwork item has a `Figure n.` caption.
 - [x] Start each caption with a brief title that is not printed inside the figure. Verified on 11 December 2026: each caption begins with a brief descriptive title separate from the exhibit content.
 - [ ] Add a concise description.
