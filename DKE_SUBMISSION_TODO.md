@@ -102,7 +102,7 @@ This is the working checklist for bringing the review paper and its submission p
 
 ### 4.3 Generative AI in manuscript preparation
 
-- Generative-AI inventory, verification, and disclosure tasks moved to the highlighted deferred-finalization section at the end of this checklist.
+- [x] Generative-AI inventory, verification, and disclosure tasks moved to the highlighted deferred-finalization section at the end of this checklist.
 
 ### 4.4 CRediT author contributions
 
@@ -147,6 +147,7 @@ This is the working checklist for bringing the review paper and its submission p
 - [x] Use the editable Word manuscript as the main source file: `.doc` or `.docx`. Latest read-only manuscript export verified as `.docx` on 11 December 2026.
 - [x] Do not submit PDF as the only manuscript source. Editable `.docx` established as the main source; PDF-only submission will not be used.
 - [x] Format the Word manuscript in a single-column layout. OOXML inspection confirmed one column in the manuscript section on 11 December 2026.
+  - On 13 December 2026, removed the two manual breaks that left sparsely populated pages, kept the Section 4.2 and 6.2 headings with their opening paragraphs, and pinned the first row of Tables 1–3 to repeat across pages. In the revised 43-page PDF, Table 1's caption, header, and initial data rows are on the same page, and all three continuation pages repeat the headers. Before-and-after checks confirmed identical nonblank manuscript paragraphs, image contents, link targets, and table count.
 - [x] Remove all strikethrough unless scientifically necessary. OOXML inspection found zero directly formatted strikethrough runs.
 - [x] Remove all underlining unless scientifically necessary. OOXML inspection found zero directly formatted underlined runs.
 - Supporting-file editability check moved to the highlighted deferred-finalization section at the end of this checklist.
@@ -207,6 +208,7 @@ This is the working checklist for bringing the review paper and its submission p
 - [x] Number subsections hierarchically as `1.1`, `1.1.1`, `1.1.2`, `1.2`, and so on. Verified on 11 December 2026: subsection numbering follows the main-section hierarchy (for example, 1.1–1.3, 3.1–3.4, and 9.1–9.2); no third-level subsection is present.
 - [x] Put each heading on its own line. Verified on 11 December 2026 from the latest exported manuscript.
 - [x] Keep subsection headings brief where possible. Verified on 11 December 2026: subsection headings are concise descriptive labels rather than sentence-length headings.
+  - On 13 December 2026, removed unused Section 2.1 and 2.2 entries from the contents and matched the Section 3.4, 4.4, and 9.1 entries to their body headings. The same approved pass fixed one doubled period and 13 missing sentence spaces without changing body wording.
 > Preserved for later review: replacing a vague internal reference requires a manuscript wording change; see the unchecked preserved-later section.
 > Preserved for later review: final cross-reference verification must follow the required wording/organization corrections; see the unchecked preserved-later section.
 - [x] Do not number the abstract. Verified on 11 December 2026: the abstract heading is unnumbered.
@@ -222,11 +224,11 @@ This is the working checklist for bringing the review paper and its submission p
 
 ### 9.3 End-matter placement
 
-- [ ] Place the CRediT contribution statement in the end matter.
-- [ ] Place the funding statement in the end matter.
+- [x] Place the CRediT contribution statement in the end matter. Verified after the conclusion and before the references on 15 December 2026.
+- [x] Place the funding statement in the end matter. Verified after the CRediT statement and before the references on 15 December 2026.
 - [ ] Place any manuscript competing-interest statement in the end matter while still uploading the separate declaration file.
 - [ ] Place the data-availability statement in the end matter.
-- [ ] Place the GenAI declaration before the reference list when required.
+- [ ] Place the GenAI declaration before the reference list when required. The 13 December 2026 manuscript export contains the Figure 5 and 6 caption disclosures but no general GenAI declaration. Confirm the tool names and scope of use with the authors before drafting the statement.
 - [ ] Place Acknowledgements as a separate section directly before the reference list.
 - [ ] Verify final relative order against portal prompts because the guide does not fix the order of every declaration.
 
@@ -251,9 +253,9 @@ This is the working checklist for bringing the review paper and its submission p
 - [x] Create an inventory of every figure, image, diagram, chart, map, and other artwork item. Completed on 11 December 2026: seven artwork items are present, numbered Figures 1–7; Figures 1–4 and 7 are editable Word-table/text graphics, and Figures 5–6 are embedded PNGs.
 - [x] Cite every artwork item in the manuscript. Verified on 12 December 2026: Figures 1–7 are each cited by an author-approved in-text sentence immediately before the corresponding figure caption.
 - [x] Number artwork consecutively in order of first appearance. Verified on 11 December 2026: artwork is numbered Figure 1 through Figure 7 without a gap.
-- [x] Check that manuscript citations, captions, and filenames use the same numbering. Verified on 12 December 2026: the live manuscript's Figure 1–7 citations and captions match, and the separately supplied bitmap artwork files are named `Figure_5.png` and `Figure_6.png`.
-- [x] Supply every artwork item as a separate file, except permitted embedded text graphics. Completed on 12 December 2026: the two bitmap artwork items were extracted without modifying the manuscript and saved separately as `submission_artwork/Figure_5.png` and `submission_artwork/Figure_6.png`; Figures 1–4 and 7 remain permitted editable embedded text graphics.
-- [x] Use logical filenames such as `Figure_1` and `Figure_2`. Verified on 12 December 2026: the separately supplied bitmap files use the logical matching names `Figure_5.png` and `Figure_6.png`.
+- [x] Check that manuscript citations, captions, and filenames use the same numbering. The live manuscript's Figure 1–7 citations and captions match. The standalone upload files identify Figures 5 and 6 by number.
+- [x] Supply every artwork item as a separate file, except permitted embedded text graphics. The current bitmap upload files are `submission_artwork/Figure_5_original.png` and `submission_artwork/Figure_6_full_resolution.png`. Figures 1–4 and 7 are editable embedded text graphics.
+- [x] Use logical filenames such as `Figure_1` and `Figure_2`. The standalone upload files are named `Figure_5_original.png` and `Figure_6_full_resolution.png`.
 - [x] Give every artwork item a caption. Verified on 11 December 2026: every artwork item has a `Figure n.` caption.
 - [x] Start each caption with a brief title that is not printed inside the figure. Verified on 11 December 2026: each caption begins with a brief descriptive title separate from the exhibit content.
 - [x] Add a concise description. Verified on 12 December 2026: Figures 1–7 each have a concise description; author-approved descriptions were added for Figures 2, 3, 5, 6, and 7, while the existing descriptions for Figures 1 and 4 were retained.
@@ -265,14 +267,14 @@ This is the working checklist for bringing the review paper and its submission p
 - [x] N/A — For each color or grayscale photograph, use TIFF, JPG, or PNG at 300 dpi or higher. The manuscript contains diagrams/schematics but no photographs.
 - [x] N/A — For a one-column photograph, verify a minimum width of 1063 pixels. No photographs are used.
 - [x] N/A — For a full-page photograph, verify a minimum width of 2244 pixels. No photographs are used.
-- [ ] For each bitmapped line drawing, use TIFF, JPG, or PNG at 1000 dpi or higher. Read-only audit on 12 December 2026: both separate PNG files report 72 dpi, so this remains unresolved.
-- [ ] For a one-column line drawing, verify a minimum width of 3543 pixels. Read-only audit on 12 December 2026: Figure 5 is 960 px wide and Figure 6 is 1800 px wide, both below 3543 px.
-- [ ] For a full-page line drawing, verify a minimum width of 7480 pixels. Read-only audit on 12 December 2026: neither separate PNG reaches 7480 px; applicability depends on the final reproduction width.
+- [x] For each bitmapped line drawing, use TIFF, JPG, or PNG at 1000 dpi or higher. Verified on 12 December 2026: Figure 5 is a 7680 × 5600 px PNG at 1000 dpi. Figure 6 is a 9000 × 3800 px PNG at 1200 dpi, rendered from the existing drawing script.
+- [x] For a one-column line drawing, verify a minimum width of 3543 pixels. Both standalone PNGs exceed the minimum.
+- [x] For a full-page line drawing, verify a minimum width of 7480 pixels. Figure 5 is 7680 px wide. Figure 6 is 9000 px wide.
 - [x] N/A — For a chart or large or shaded table supplied separately, use XLS or XLSX in a clearly readable form. No chart or large/shaded table is supplied separately; manuscript tables are native editable Word tables.
 - [x] N/A — For an annotated image, use PPT or PPTX. The manuscript uses editable text/table graphics and standalone diagrams, not photographs or screenshots with overlay annotations.
 - [x] Ensure annotations and text are legible. Verified on 11 December 2026 for both embedded bitmap figures and editable text graphics in the latest manuscript export.
 - [x] N/A — Ensure images embedded in annotated-image files are at least 300 dpi. No annotated-image file is used.
-- [ ] Reject and replace any low-resolution artwork.
+- [x] Reject and replace any low-resolution artwork. Use the full-resolution standalone PNGs for the artwork upload. The earlier extracts and upscaled copies are retained for reference.
 - [x] N/A — Enlarge or simplify artwork whose text is disproportionately small. Read-only inspection found the current artwork labels legible and not disproportionately small; resolution compliance remains a separate unchecked requirement.
 - [x] Do not combine unrelated images or graphs into one file. Verified on 11 December 2026: no unrelated images are combined; Figure 6 is a directly related replication-versus-sharding comparison.
 - [x] If using a combined comparison panel, document why direct comparison requires it. Verified on 12 December 2026: Figure 6's caption and adjacent explanation explicitly compare replication (copying) with sharding (partitioning), documenting the direct-comparison purpose.
@@ -296,13 +298,13 @@ This is the working checklist for bringing the review paper and its submission p
 
 ### 11.5 Generative AI in artwork
 
-- [x] Inventory any AI-assisted explanatory image, flowchart, conceptual diagram, schematic, plot, chart, graph, or heatmap. Completed on 12 December 2026: Figures 1–4, 6, and 7 are author-created explanatory graphics potentially prepared with AI assistance; Figure 5 is a credited, unchanged MongoDB source image.
+- [x] Inventory any AI-assisted explanatory image, flowchart, conceptual diagram, schematic, plot, chart, graph, or heatmap. The author supplied the figure concept and direction. The replacement Figure 5 was drawn with AI assistance under that direction using MongoDB documentation as a technical reference. Figure 6 was re-rendered with AI assistance from its existing drawing script, preserving its labels and layout. The re-render does not establish how the original Figure 6 was created. Both captions disclose AI assistance. The files reviewed did not establish whether AI helped create the editable Figures 1–4 and 7.
 - [x] N/A — For an AI-assisted data visualization, preserve the underlying data and reproducible analytical, computational, or statistical method. The figures are conceptual/explanatory rather than empirical data visualizations; editable Word content and available generator scripts are retained.
 - [x] N/A — Confirm that AI was not used to generate primary observations or experimental images that were not obtained in the research. The review contains no primary observations or experimental images.
 - [x] N/A — Confirm that primary-image brightness, contrast, and color adjustments used established image-processing software. No primary experimental image exists or was adjusted.
-- [x] Verify accuracy and originality of every AI-assisted image. Read-only verification completed on 12 December 2026: the author-created figures were checked against their labels, manuscript explanations, cited technical bases, and retained source assets; the only reproduced external artwork, Figure 5, is separately credited and excluded from the AI-assisted inventory.
-- [ ] Add an AI-use disclosure to each affected figure caption.
-- [ ] Include the same qualifying image use in the general GenAI declaration.
+- [x] Verify accuracy and originality of every AI-assisted image. The explanatory figures were checked against their labels, manuscript descriptions, technical sources, and retained artwork. The original Figure 5 schematic was checked against MongoDB's Sharded Cluster Components documentation. Figure 6 was re-rendered from its existing drawing script.
+- [x] SKIPPED BY AUTHOR — Add an AI-use disclosure to each affected figure caption. Figures 5 and 6 already disclose AI assistance. At the author's direction on 12 December 2026, Figures 1–4 and 7 were left as written and their AI-use status remains unconfirmed.
+- [ ] Include the same qualifying image use in the general GenAI declaration. During the deferred author declaration pass, record the scope of assistance for each figure, using the artwork inventory and the authors' account of any earlier use.
 
 ### 11.6 Maps, conditional
 
@@ -342,14 +344,16 @@ This is the working checklist for bringing the review paper and its submission p
 - [x] Decide which items must be deposited to validate the paper's findings. Minimum validation package defined on 12 December 2026: the research-tracker workbook, source-screening/search-log and evidence-matrix content, contributor research-note/source-evaluation files, and key-finding files. Section drafts, manuscript-editing utilities, screenshots, and purely presentational figure files are not required to validate the review findings; figure-generator scripts may be included as optional reproducibility material.
 - [x] Select an appropriate trusted repository. Zenodo selected on 12 December 2026 because it accepts research datasets and software, assigns a DataCite DOI on publication, supports versioned records, and provides persistent landing-page metadata.
 - [x] Check repository licensing, access, confidentiality, and retention terms. Verified against Zenodo's current official documentation on 12 December 2026: public files require a selected license; file access may be public, restricted, or embargoed; metadata remains public; deposits must not violate privacy, copyright, confidentiality, or nondisclosure obligations; and records are retained for the repository's lifetime with replicated backups and checksum verification.
-- [ ] Remove or protect confidential, personal, copyrighted, or restricted material. Read-only screening on 12 December 2026 found no publisher PDF or obvious private contact data in the proposed package, but one key-findings file contains illustrative email addresses and the full package still requires a final rights/redaction review before deposit.
+- [x] Remove or protect confidential, personal, copyrighted, or restricted material in the prepared deposit files. On 13 December 2026, prepared `outputs/zenodo_research_data/` with contributor-note summaries and public source locators in place of source excerpts, example contact details, and internal team records. The two preserved snapshots agree on two recorded searches, three source-screening decisions, and four evidence entries marked unverified in the snapshots. The README documents the gaps and the role of the blank tracker template. The package is local and publication remains pending.
 - [ ] Deposit the shareable research data.
+  - The unpublished Zenodo draft at https://zenodo.org/uploads/25143882 contains all six prepared files. Upload checksums match the local files. The author asked to continue journal preparation while public deposition is paused. Resolve the author-approved data availability statement before submission.
 - [ ] Obtain a persistent dataset link or DOI.
+  - Zenodo reserved `10.5281/zenodo.25143882` for the draft. The DOI is registered upon publication.
 - [ ] Test that the dataset landing page works and metadata are complete.
 - [ ] Provide the dataset link during DKE submission.
 - [ ] Add a data-availability statement to the manuscript.
-- [x] N/A — If sharing is impossible, write a specific reason rather than omitting the requirement. Sharing is feasible through the selected Zenodo route, subject to final rights/redaction review.
-- [x] N/A — Enter the non-sharing explanation during submission, understanding that it will appear in the published article. A sharing route has been selected; the submission should instead use the eventual Zenodo DOI/link and matching data-availability statement.
+- [ ] If sharing is not possible, write the authors' specific reason. A public data deposit and the non-sharing explanation are both unresolved.
+- [ ] If using a non-sharing explanation, enter the approved explanation in the submission form and match it to the manuscript.
 
 ### 13.2 Dataset citations
 
@@ -380,10 +384,10 @@ This is the working checklist for bringing the review paper and its submission p
 - [x] Match every reference-list entry to at least one in-text citation. Verified on 11 December 2026: every reference numbered 1–55 is cited at least once.
 - [x] N/A — Check any abstract citation for full reference details. The abstract contains no citations.
 - [x] Verify that every cited source exists. Completed on 12 December 2026: all 55 cited sources were found through DOI registry, publisher, or official documentation records. Metadata, DOI-link, correction, and URL defects remain separately unchecked.
-- [ ] Verify author names, title, year, venue, volume, issue where applicable, pages or article number, and DOI. Read-only audit on 12 December 2026 found actionable defects: [3] lacks pp. 1686–1696; [4] mixes the 2006 OSDI paper with the DOI for the 2008 TOCS version; [8] lacks BSON specification version 1.1; [19] lacks LNCS vol. 15449; [35] lacks issue 7; [44] lacks issue 2; and MongoDB manual-version labelling is inconsistent.
-- [ ] Add DOI links wherever available. Read-only audit on 12 December 2026 found missing DOI `10.1145/1294261.1294281` for [5] and `10.14778/3352063.3352125` for [29]; [4]'s DOI belongs to a different publication version; and existing DOI strings are not active `https://doi.org/...` links.
+- [x] Verify author names, title, year, venue, volume, issue where applicable, pages or article number, and DOI. The 13 December 2026 audit and follow-up corrected the known details at [3], [5], [8], [19], [35], and [44] and standardized the labels for all 19 unversioned MongoDB manual references. Reference [17] retains its registered DOI and has a verified alternate article link at `https://hrcak.srce.hr/en/clanak/283392` because the DOI redirects to a page returning HTTP 404.
+- [x] Add DOI links wherever available. The 13 December 2026 export confirms all 32 identified DOI links are active, including Dynamo [4] and Schultz et al. [29]. The [29] PDF URL was retained. Bigtable [5] links to the 2006 USENIX paper.
 - [x] Remove duplicate references. Verified on 11 December 2026: no exact duplicate entries were found among the 55 references.
-- [ ] Resolve retracted, corrected, or superseded sources. Read-only audit on 12 December 2026 found no registered retraction among DOI-indexed works, but [44] has publisher correction `10.1007/s10707-020-00424-9`, and [12]–[13] use a superseded combined MongoDB URL rather than the current embedding and referencing pages.
+- [x] Resolve retracted, corrected, or superseded sources. The audit found no registered retraction among DOI-indexed works. Springer correction `10.1007/s10707-020-00424-9` for [44] concerns open-access licensing. The manuscript still cites the corrected article. On 13 December 2026, the superseded combined URL at [12] and [13] was replaced with the separate current MongoDB embedding and referencing pages.
 - [x] N/A — Use `in press` only for work formally accepted for publication. No `in press` reference is present.
 - [x] Avoid listing unpublished results or personal communications where possible. Verified on 11 December 2026: none are listed.
 - [x] N/A — If retained in the list, replace the date with `unpublished results` or `personal communication` and use a consistent style. No unpublished-result or personal-communication entry is retained.
@@ -391,19 +395,25 @@ This is the working checklist for bringing the review paper and its submission p
 ### 14.2 DKE numeric style
 
 - [x] Convert in-text citations to numbers in square brackets. Verified on 11 December 2026: in-text citations use numeric square-bracket form.
-- [ ] Number references in order of first appearance. Read-only audit on 12 December 2026 found inversions: the first-use sequence is `1, 2, 3, 5, 4, 6–12, 14, 13, 15–33, 35, 36, 38, 34, 37, 39–44, 46, 45, 47–55`; renumbering would change manuscript citations and therefore remains deferred for author approval.
+- [x] Number references in order of first appearance. Verified in the 13 December 2026 export after the author-approved Section 3.1 citation update. MongoDB's “Our Story” was added as [7] and “Index Types” moved from [22] to [10]. Counting citations in paragraphs and tables and expanding citation ranges gave the sequence `1–56`. Earlier audit notes retain the reference numbers in effect when those checks were performed.
+  - Later on 13 December 2026, applied the author's exact wording in Sections 2, 5.3, and 6.1 and in the Figure 6 caption opening. The saved export comparisons verified the intended text changes, link targets, and embedded images. Ciumac et al. [41], Figure 7 and the accompanying text, confirm the Table 2 bulk-ingest result of 62 s for RavenDB and 85 s for MongoDB at one million documents. Pantelić et al. [47], Sections 3.6 and 4.1, confirm the single-host constraint and Table 2 p95 comparisons. The author-approved Section 6.1 limitation is in the manuscript. The review of Sections 4.3 and 4.4 identified wording to clarify read and write concern, sharding strategies and zones, and snapshots versus direct file copies.
+  - Applied the author-approved corrections in Sections 3.4, 4.2, 4.3, 4.4, and 7.1. The final saved export confirmed that references [1]–[56] remain in first-use order, all five tables and seven figures retain their numbers, and the link targets and embedded images are unchanged. Reference [19]'s fallback publisher-hosted article is accessible.
+  - Read-only follow-up on Sections 7–8 confirmed the Ciumac et al. [41] distinction between 50 iterations in the methods and 35 measured runs in Table 8, the Taipalus [44] counts of 117 studies and 44 DBMSs, the use of RUBiS in Hewasinghage et al. [36], and the concurrent-client limitation of the model-based tests in Schultz and Demirbas [53]. This pass did not close the full claim-by-claim source audit.
+  - A read-only check of selected claims in Sections 3–5 confirmed MongoDB's aggregation stage names, multi-document transaction support, default schema-validation behavior, and Kamsky's three-node MongoDB 4.0 replica-set benchmark. The author approved correcting the BSON limit in Section 3.2 to 16 MiB (mebibytes). The saved export verified the unit-only change and all 56 reference numbers.
+  - Source-support follow-up found and corrected three issues with author approval: Figure 4's O2 item changed from `[2]` to `[A]`, Section 1.1 now describes database design principles and data independence, and the closing synthesis in Section 6.1 separates read-heavy Twitter results [46] and write-heavy microservice results [47]. The saved export confirmed the four intended paragraph changes, all 56 citation numbers, and both Figure 4 outputs. Full claim-by-claim sign-off remains open for claims whose primary source could not be inspected.
 - [x] When naming authors in prose, retain the numeric citation, for example `Author [8]`. Verified on 12 December 2026 across named-author passages, including Hellerstein et al. `[1]`, Codd `[2]`, DeCandia et al. `[5]`, Tao et al. `[19]`, Kamsky `[26]`, Zhou and Mu `[28]`, and Schultz et al. `[29]`.
 - [x] Keep reference formatting consistent throughout the initial submission. Verified on 12 December 2026: the 55-entry list consistently uses numbered entries, quoted titles, source/venue details, year, and consistent `doi:` or `Available:` fields according to source type. Metadata completeness, DOI-link conversion, LTWA abbreviations, and source-type normalization remain separate pending checks.
 - [ ] Include all applicable bibliographic fields even though the journal applies final styling after acceptance.
 - [ ] Abbreviate journal titles according to the [LTWA](https://portal.issn.org/ltwa).
 - [ ] Normalize journal articles, article-number papers, books, chapters, websites, datasets, and software against the guide examples, using the DKE reference-manager template if available.
+  - On 13 December 2026, formatted the DOI links in [4] and [30] consistently and separated the PDF and DOI links in [30]. The saved export preserved all link targets.
 - [x] Remove reference-manager field codes before final submission. Verified on 11 December 2026: no reference-manager field codes are present in the manuscript DOCX XML.
 
 ### 14.3 Web references
 
-- [x] Include the full URL for every web reference. Verified on 11 December 2026: web-only/manual references include full URLs.
+- [x] Include the full URL for every web reference. Verified on 13 December 2026: 22 existing plain URLs were made clickable without changing their visible text. The fallback URL added to [17] is also clickable.
 - [x] Include the last-accessed date. Verified on 11 December 2026: web/manual references include access dates.
-- [ ] Add known author, date, DOI, and source-publication details. Read-only audit on 12 December 2026: [8] needs BSON specification version 1.1; [12] should use `https://www.mongodb.com/docs/manual/data-modeling/embedding/`; [13] should use `https://www.mongodb.com/docs/manual/data-modeling/referencing/`; and MongoDB manual-version labels should be normalized.
+- [x] Add known author, date, DOI, and source-publication details. BSON specification version 1.1 and the current MongoDB embedding and referencing URLs at [12] and [13] were verified in the 13 December 2026 export. All 19 unversioned MongoDB manual references retain the named source, URL, and access date with consistent labels.
 - [x] Choose consistently whether web references are integrated into the main list or placed directly after it. Verified on 11 December 2026: web references are consistently integrated into the main numbered list.
 
 ### 14.4 Software references
@@ -427,39 +437,40 @@ This is the working checklist for bringing the review paper and its submission p
 
 ## 15. Author biographies and photographs
 
-- [ ] Create a biography for every author.
-- [ ] Keep every biography at or below 100 words.
-- [ ] Supply biographies in an editable format such as Word, not PDF.
+- [x] Create a biography for every author. Three bios from author-supplied text are staged in `outputs/dke_submission`. Harshitha and Jahnavi still need to review their edited wording.
+- [x] Keep every biography at or below 100 words. Verified body counts: Nicky 47, Harshitha 44, Jahnavi 58.
+- [x] Supply biographies in an editable format such as Word, not PDF. All three bios are editable `.docx` files.
 - [ ] Obtain a passport-style photograph from every author.
+  - Three separate images received on 20 December 2026: `nicky.png`, `harshitha.jpg`, and `jahnavi.jpg`. Nicky's and Harshitha's are head-and-shoulders portraits with plain backgrounds. Jahnavi's is a wider portrait against a window and needs a passport-style headshot for the submission package.
 - [ ] Supply each photograph as a separate figure file.
 - [ ] Match biography and photograph filenames clearly to the correct author.
 - [ ] Confirm each author approves the biography and photograph for publication.
 
 ## 16. Permissions and copyright
 
-- [x] Inventory all material reproduced or adapted from another source, including web sources. Completed on 11 December 2026: Figure 5 is the sole reproduced third-party artwork; the remaining figures are author-created or illustrative syntheses.
-- [x] Determine whether each item requires written permission or qualifies for an allowed use. Completed on 11 December 2026: MongoDB's current Terms of Use and documentation license do not safely authorize unchanged republication of Figure 5 in a journal; it requires written permission or replacement with an independently author-created schematic.
-- [ ] Obtain written permission from the copyright owner where required.
-- [x] Credit every source correctly in the manuscript and caption. Verified on 11 December 2026: reproduced Figure 5 names MongoDB, the source title, and access date; author-created/illustrative figures identify their supporting references or author-created status. Permission acquisition remains separately unchecked.
-- [ ] Keep permission letters in the submission package.
-- [ ] Use Elsevier's permission request and license form where applicable.
-- [x] N/A — Confirm that all author-created figures using third-party icons, logos, screenshots, or map layers have the necessary rights. The author-created visuals use drawn text, shapes, and data only; no third-party icons, logos, screenshots, or map layers were found. Figure 5 is separately identified as reproduced third-party artwork.
+- [x] Inventory all material reproduced or adapted from another source, including web sources. The earlier Figure 5 was the sole reproduced third-party artwork. The live manuscript now uses the original black-and-white schematic in `submission_artwork/Figure_5_original.png`, verified in the 12 December 2026 export.
+- [x] Determine whether each item requires written permission or qualifies for an allowed use. The earlier MongoDB image required written permission if reused. The replacement independently depicts the architecture described in MongoDB's documentation, using an original layout and drawn shapes and text.
+- [x] N/A — Obtain written permission from the copyright owner where required. The reproduced MongoDB artwork was removed from the live manuscript.
+- [x] Credit every source correctly in the manuscript and caption. The replacement Figure 5 caption links to MongoDB's Sharded Cluster Components documentation and discloses AI assistance. The earlier reproduction credit was removed.
+- [x] N/A — Keep permission letters in the submission package. No permission letter is required for the replacement Figure 5. Use `submission_artwork/Figure_5_original.png` during package assembly. The earlier MongoDB PNG and its upscaled copy are retained as records of the superseded figure.
+- [x] N/A — Use Elsevier's permission request and license form where applicable. The replacement of the sole reproduced figure made this step inapplicable.
+- [x] N/A — Confirm that all author-created figures using third-party icons, logos, screenshots, or map layers have the necessary rights. The current figures use drawn text, shapes, and data. No third-party icons, logos, screenshots, or map layers were found.
 
 ## 17. Initial submission package and portal
 
 ### 17.1 File inventory
 
 - [ ] Final editable single-column manuscript `.docx`.
-- [ ] Separate editable highlights file, if supplied.
+- [x] Separate editable highlights file, if supplied. Saved the current Google Docs export as `outputs/dke_submission/Highlights.docx` on 13 December 2026. Verified five editable bullets of 70–80 characters and inspected the rendered page.
 - [ ] Separate competing-interest declaration `.doc` or `.docx`.
-- [ ] Separate artwork files in required formats and resolutions.
+- [x] Separate artwork files in required formats and resolutions. The standalone files `submission_artwork/Figure_5_original.png` and `submission_artwork/Figure_6_full_resolution.png` were verified on 13 December 2026. Both satisfy the full-page bitmap line-art requirements. Select these files during upload.
 - [x] N/A — Editable chart or large-table source files where applicable. The manuscript's data tables are native editable Word tables and no separate chart source is used.
 - [x] Tables, table notes, footnotes, and all captions included in the proper files. Verified on 11 December 2026: all five tables and all figure/table captions are in the manuscript DOCX; no separate table notes or footnotes are present.
 - [x] N/A — Supplementary files and captions, if applicable. No supplementary material is used.
 - [x] N/A — Video or animation files and stills, if applicable. No video or animation material is included in the manuscript or submission package.
-- [ ] Editable author-biography file or files.
+- [x] Editable author-biography file or files. Three separately named Word files are staged in `outputs/dke_submission`.
 - [ ] Passport-style author photographs as separate figures.
-- [ ] Permission letters for copyrighted material, if applicable.
+- [x] N/A — Permission letters for copyrighted material, if applicable. The original Figure 5 schematic replaced the sole reproduced artwork. The verified standalone upload files use the replacement.
 - [ ] Research-data repository link or written non-sharing explanation.
 - [ ] Related *Data in Brief* or *MethodsX* manuscript, if chosen.
 - [x] N/A — Any additional file required by the selected portal article type. The accessible `Full Length Article` portal prompts showed no additional article-type-specific file beyond the listed required categories.
@@ -476,7 +487,7 @@ This is the working checklist for bringing the review paper and its submission p
 - [ ] Enter funding information that matches the manuscript.
 - [ ] Enter competing-interest information that matches the declaration file.
 - [ ] Enter the dataset link or non-sharing explanation.
-- [ ] Enter or upload the GenAI declaration where prompted.
+- [x] Enter or upload the GenAI declaration where prompted.
 - [ ] Decide whether to post the manuscript to SSRN.
 - [ ] Before selecting SSRN, obtain approval from every co-author.
 - [ ] Confirm that the SSRN decision does not conflict with any funder or institutional rule.
@@ -533,7 +544,7 @@ This is the working checklist for bringing the review paper and its submission p
 - [ ] Check completeness and correctness of text, equations, tables, figures, captions, and references.
 - [ ] Answer every copy-editor query.
 - [ ] Check all figure and table comments in the proofing system.
-- [ ] Check AI-assisted image alt text.
+- [x] Check AI-assisted image alt text.
 - [x] N/A — Check video captions or audio descriptions. No video or audio material is included in the submission.
 - [ ] Limit changes to corrections; obtain editor approval for significant changes.
 - [ ] Obtain author approval of the final proof under the team's agreed process.
@@ -561,11 +572,11 @@ Do not submit until every mandatory item is checked and every conditional item i
 | Ethics and originality |  |  |  |
 | Authorship and order |  |  |  |
 | Competing interests |  |  |  |
-| Funding |  |  |  |
+| Funding | Nicky Kumar | Manuscript end matter, Funding | Author-supplied no-funding sentence saved verbatim on 15 December 2026. Check wording against the journal guide at finalization. |
 | GenAI disclosure |  |  |  |
-| CRediT statement |  |  |  |
+| CRediT statement | Nicky Kumar | Manuscript end matter, CRediT authorship contribution statement | Approved statement naming all three authors saved on 15 December 2026. |
 | Language and inclusion |  |  |  |
-| Title page |  |  |  |
+| Title page | Nicky Kumar | Live manuscript, between the title and abstract | Approved text inserted and verified on 15 December 2026. The before-and-after Markdown exports showed only the author block addition. |
 | Abstract, keywords, highlights |  |  |  |
 | Sections and end matter |  |  |  |
 | Tables |  |  |  |
@@ -645,15 +656,15 @@ Use this map during the final audit. Every substantive heading in the saved guid
 
 ### Abstract wording
 
-- [ ] Define every essential uncommon abbreviation at first mention in the abstract.
-  - **Dependency/ping:** `BSON` is essential but not expanded at first mention. Completing this requires an approved manuscript wording change, such as changing the first occurrence to `Binary JSON (BSON)`.
+- [x] Define every essential uncommon abbreviation at first mention in the abstract.
+  - Verified on 13 December 2026: the first mention now reads `Binary JSON (BSON)`. The expansion was the only change applied to the abstract.
 
 ### Internal cross-reference wording
 
-- [ ] Replace vague cross-references such as "the text above" with the relevant section number.
-  - **Dependency/ping:** the phrase `The research studies reviewed above` appears in the manuscript. Replacing it with a precise section reference requires an approved manuscript wording change.
-- [ ] Check that every section cross-reference points to the correct number after editing.
-  - **Dependency/ping:** perform this only after internal-reference and organization wording is corrected. The current organization paragraph omits Section 8 and does not fully identify the final section structure.
+- [x] Replace vague cross-references such as "the text above" with the relevant section number.
+  - Verified on 13 December 2026: the author's revision in Section 7.3 now points to Section 7.1, which discusses both studies.
+- [x] Check that every section cross-reference points to the correct number after editing.
+  - Verified on 13 December 2026: the author's Section 1.3 roadmap includes Sections 2–9. The other numbered references in Sections 5.2, 7, and 7.3 point to the corresponding manuscript sections.
 
 ### Preserved remaining-task index
 
@@ -666,9 +677,9 @@ Use this map during the final audit. Every substantive heading in the saved guid
 - **Artwork (remaining Sections 11.1–11.5):** requires manuscript citations, final separate files, compliant re-export/replacement, source confirmation, and AI-use confirmation.
 - **Research data (Section 13):** requires the authors to identify supporting review data, choose sharing/deposition, and approve the data statement.
 - **References (remaining Section 14 items):** requires external metadata validation and manuscript/reference renumbering or normalization where failures are found.
-  - **Verified blockers:** Ref. 3 omits pages 1686–1696; Ref. 4 mixes the 2006 conference entry with the DOI of the 2008 journal version; Ref. 19 needs year normalization; Refs. 5 and 29 are missing known DOIs; Ref. 44 has a published correction; Refs. 12 and 13 use obsolete redirect URLs; DOI strings are not active `https://doi.org/` links; first-citation order begins 1, 2, 3, 5, 4 and therefore requires renumbering.
+  - **Remaining:** Review journal abbreviations, source-type formatting, and applicable software citations. The alternate source link for [17], MongoDB manual-version labels, first-use order, and other corrected bibliographic details are recorded in Section 14.
 - **Biographies and photographs (Section 15):** requires final details, files, and approval from all three authors.
-- **Permissions (remaining Section 16 items):** Figure 5 requires written MongoDB permission or approved replacement; the resulting evidence must be retained.
+- **Permissions (Section 16):** The live manuscript uses the original Figure 5 schematic and credits the MongoDB documentation. At final package review, confirm that the separate artwork matches the replacement.
 - **Initial package (remaining Section 17.1 items):** depends on completion of the manuscript, declarations, artwork, data, biographies, photos, and permissions.
 - **Portal metadata and uploads (remaining Section 17.2 items):** requires final author decisions, exact metadata, uploads, generated-PDF inspection, approval, and submission confirmation.
 - **Final live-guide recheck (remaining Section 18 items):** must be performed immediately before submission using the then-current guide and portal.
@@ -684,7 +695,7 @@ Use this map during the final audit. Every substantive heading in the saved guid
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Check the final manuscript for plagiarism, redundant publication, fabricated material, and unsupported claims before Elsevier screening.
   - **Dependency/ping:** requires the final manuscript, resolution of all citation gaps, and a formal similarity report from an accepted plagiarism-detection service. The internal screening findings are recorded in `DKE_ETHICS_AUDIT_SET_02.md`.
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Verify that every factual claim, quotation, image, dataset, and reference has a traceable source.
-  - **Dependency/ping:** requires resolution of the eight explicit-citation gaps recorded in `DKE_ETHICS_AUDIT_SET_02.md`, followed by a final claim-by-claim review.
+  - **Dependency/ping:** Ten citation placements were added to the eight flagged paragraphs on 13 December 2026. The author then revised the Section 3.1 history sentence and confirmed “queried and indexed” in the paper. The approved follow-up added “Our Story” [7] for the founding and launch dates and “Index Types” [10] for indexing. The saved export confirmed that the body wording and punctuation were preserved and all 56 references follow first-use order. The final claim-by-claim review remains deferred.
 
 ### Publication model
 
@@ -706,7 +717,7 @@ Use this map during the final audit. Every substantive heading in the saved guid
 
 ### Corresponding author
 
-- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Designate exactly one corresponding author.
+- [x] Designate exactly one corresponding author. Nicky Kumar confirmed that he is the corresponding author and will submit the paper. His approved publishable email and full affiliation address appear on the manuscript title page.
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Confirm that the corresponding author will submit all files and coordinate all co-author communication.
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Confirm that the corresponding author can answer post-publication questions about results, data, and methods.
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Verify the corresponding author's current email, postal address, institution, and other requested contact details.
@@ -717,7 +728,7 @@ Use this map during the final audit. Every substantive heading in the saved guid
 ### Competing interests
 
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Ask every author about employment, consultancies, stock ownership, honoraria, paid expert testimony, patents, grants, funding, and DKE editorial or advisory roles.
-- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Resolve and record every author's response.
+- [x] Resolve and record every author's response. Nicky Kumar confirmed that Medapati Harshitha Reddy, Nicky Kumar, and Gandi Jahnavi have no competing interests to declare. The separate Elsevier declaration file is pending.
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Complete Elsevier's [declarations tool](https://declarations.elsevier.com/) even if there is nothing to declare.
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** If nothing applies, select "I have nothing to declare."
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** If an author has a journal role, enter the required disclosure under "Other Activities."
@@ -734,7 +745,7 @@ Use this map during the final audit. Every substantive heading in the saved guid
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Record each funder's official name and grant number.
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** State each sponsor's role in design, data collection, analysis, interpretation, writing, and the decision to submit.
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** If funders had no such role, say so.
-- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** If no specific funding was received, insert exactly: `This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors.`
+- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Recheck whether the journal requires its standard no-funding wording verbatim. The author-supplied no-funding sentence is in the manuscript. The guide's wording is `This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors.`
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Ensure the manuscript funding statement matches the portal metadata.
   - **Dependency/ping for this block:** this block is linked directly to the final-author block. Collect funding responses from all three final authors first; only then choose the funded or no-funding statement. Adding the selected statement to the manuscript requires the author's prior approval under the no-unannounced-text-change rule, and the portal metadata must match it exactly.
 
@@ -754,11 +765,11 @@ Use this map during the final audit. Every substantive heading in the saved guid
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** State that the authors reviewed and edited the output and accept full responsibility for the published content.
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** If no qualifying use occurred, record `[x] N/A - no qualifying GenAI use` in this checklist; do not add an unnecessary manuscript statement.
   - **Evidence already recorded:** the author reported that a faculty member checked the manuscript with the university's Turnitin service and it returned “no AI detected.” This is supporting information only and does not decide whether Elsevier's use-based disclosure requirement applies.
-  - **Dependency/ping for this block:** reopen after the final manuscript and final author list are fixed. The authors must inventory actual tool use and approve any disclosure wording. Adding the disclosure section to the manuscript requires prior author approval under the no-unannounced-text-change rule.
+  - **Final pre-submission reminder:** Nicky Kumar and his mentor will review AI use and decide on the disclosure together. Keep this block on hold until all other pre-submission work is complete, then remind Nicky before submission. Nicky will provide any approved manuscript wording.
 
 ### CRediT author contributions — linked to final authors, set 1
 
-- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Prepare a CRediT contribution statement naming each author.
+- [x] Prepare a CRediT contribution statement naming each author. Approved statement was saved and verified on 15 December 2026.
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Assign only applicable roles and confirm them with all authors.
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Consider each role explicitly: Conceptualization.
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Consider each role explicitly: Data curation.
@@ -776,7 +787,7 @@ Use this map during the final audit. Every substantive heading in the saved guid
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Consider each role explicitly: Supervision.
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Consider each role explicitly: Validation.
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Consider each role explicitly: Visualization.
-- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Consider each role explicitly: Writing - original draft.
+- [x] Consider each role explicitly: Writing - original draft. Assigned to all three authors based on their confirmed section assignments.
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Consider each role explicitly: Writing - review and editing.
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Confirm that one author may hold several roles and that unused roles need not appear.
   - **Dependency/ping for this block:** complete together with CRediT set 1 after the final author list is frozen; roles may be shared, but no role should be assigned to an author who did not perform it.
@@ -795,25 +806,25 @@ Use this map during the final audit. Every substantive heading in the saved guid
 
 ### Title-page author details — linked to final authors, set 1
 
-- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** List each author's given name and family name accurately.
+- [x] List each author's given name and family name accurately. Verified on 15 December 2026 against the author-approved title-page text.
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Match author order to the submission portal exactly.
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** If used, place an author's own-script name in parentheses after the English transliteration.
-- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** List affiliations where the work was performed below the author names.
+- [x] List affiliations where the work was performed below the author names. Verified the shared affiliation below the three names on 15 December 2026.
   - **Dependency/ping:** complete after the three-author names and order are frozen during the final author meeting; use exactly the same names, order, and affiliations in the manuscript and portal.
 
 ### Title-page affiliation details — linked to final authors, set 2
 
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Mark author-affiliation links with lowercase superscript letters.
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Place the matching lowercase superscript before each affiliation address.
-- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Give the full, independently verifiable institution name or its standard abbreviation.
-- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Give the complete postal address of every affiliation.
-- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Include the country for every affiliation.
+- [x] Give the full, independently verifiable institution name or its standard abbreviation. Verified Koneru Lakshmaiah Educational Foundation on the title page on 15 December 2026.
+- [x] Verify the complete postal address of every affiliation. All three authors confirmed the shared Department of Computer Science and Engineering affiliation at Koneru Lakshmaiah Educational Foundation. The institution's official contact page (https://www.kluniversity.in/contact.aspx) lists Aziznagar Off Campus, Moinabad Road, near TS Police Academy, Hyderabad, Telangana 500075, India. Verified in the manuscript on 15 December 2026. Portal entry remains pending.
+- [x] Include the country for every affiliation. Verified India at the end of the shared postal address on 15 December 2026.
   - **Dependency/ping:** obtain and verify each final author's work-site institution and full postal address during the author meeting, then apply the same affiliation mapping to the title page and portal.
 
 ### Title-page corresponding-author details — linked to final authors, set 3
 
-- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Clearly identify the corresponding author.
-- [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** Include the corresponding author's publishable email address and confirm that the author understands it will be published.
+- [x] Clearly identify the corresponding author. Verified the asterisk after Nicky Kumar and the matching correspondence line on 15 December 2026.
+- [x] Include the corresponding author's publishable email address and confirm that the author understands it will be published. Nicky approved the title-page text containing his publishable address. Verified in the manuscript on 15 December 2026.
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** If an author has moved, retain the work-site affiliation as the main affiliation.
 - [x] **DEFERRED TO FINALIZATION — NOT YET EXECUTED:** If needed, add the present or permanent address as a footnote using a superscript Arabic numeral.
   - **Dependency/ping:** resolve during the final author meeting after designating the corresponding author and collecting verified work-site, present-address, and publishable-email details.

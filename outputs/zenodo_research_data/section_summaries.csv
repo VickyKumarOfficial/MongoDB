@@ -1,0 +1,24 @@
+section,topic,contributor_record_summary,key_findings_available,source_evaluation_available
+1.1,Background and evolution of database systems,Uses historical DBMS architecture and relational data independence to introduce database systems.,Yes,Yes
+1.2,Emergence of NoSQL databases,"Uses Bigtable and Dynamo to discuss distribution, availability, and changing workload demands.",Yes,Yes
+1.3,"Purpose, scope, research questions, and organization",Reviews candidate overviews to frame the scope and distinguish background from comparative evidence.,Yes,Yes
+3.1,History and document-oriented model,Collects database-evolution and document-model sources for historical and conceptual background.,Yes,No
+3.2,"BSON, documents, collections, and flexible schemas",Collects conceptual material for explaining document structures and flexible schemas. The companion finding note records no public URL.,Yes,No
+3.3,"Embedding, referencing, and relational comparison",Collects sources on relationships and data-model choices for a structural comparison.,Yes,No
+3.4,MongoDB within the NoSQL ecosystem,"Uses a survey of key-value, document, wide-column, and graph models for classification.",Yes,No
+4.1,"Architecture, storage, and query processing",Separates the storage-engine description from query-planning observations reported for MongoDB 7.0.1.,Yes,Yes
+4.2,"Indexing, aggregation, and transactions","Collects documentation and studies on index selection, aggregation, and transaction benchmarking.",Yes,Yes
+4.3,"Replication, sharding, and consistency","Collects documentation and research on replica synchronization, replication protocols, and tunable consistency. The evaluation file is empty.",Yes,No
+4.4,"Security, recovery, and performance","Groups operational guidance on security, backups, and performance.",Yes,Yes
+5.1,Document modeling and schema-design choices,Compares research approaches for choosing document structures in light of workload requirements.,Yes,Yes
+5.2,"Embedding, referencing, validation, and indexing",Connects modeling trade-offs with validation and indexing considerations.,Yes,Yes
+5.3,Application domains and unsuitable workloads,Collects domain-specific and benchmark examples to illustrate workload-dependent suitability.,Yes,Yes
+6.1,MongoDB compared with relational systems,Compares study workloads and constraints when interpreting relational and document-store measurements.,Yes,Yes
+6.2,MongoDB compared with other NoSQL models,Compares model characteristics and documents the limits of cross-system benchmark comparisons.,Yes,Yes
+6.3,Selection criteria and workload trade-offs,"Combines database-selection frameworks, benchmark methods, and limits reported in the literature.",Yes,Yes
+7.1,Emerging research and application trends,Collects applied database evaluations and research on document design.,Yes,Yes
+7.2,"Technical, operational, and security challenges",Uses a systematic review to frame authorization and access-control requirements.,Yes,Yes
+7.3,Evidence gaps in current research,Uses a review of SQL and NoSQL performance studies to frame comparability gaps.,Yes,Yes
+8.1,Workload-specific benchmarking and intelligent optimization,Uses optimization and database design studies to motivate workload-specific testing.,Yes,Yes
+8.2,"Distributed consistency, security, and privacy",Uses research on queryable encryption to illustrate open questions in privacy and security.,Yes,Yes
+8.3,"Interoperability, edge deployment, and energy efficiency",Uses interoperability and edge/fog database research to frame future evaluation questions.,Yes,Yes
